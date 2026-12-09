@@ -2,7 +2,7 @@
 
 **Tus cumbres y las montañas del mundo en 3D.** Una app web instalable (PWA) para llevar el registro de las cimas que he hecho, explorar las siguientes y verlas en relieve 3D sobre imagen de satélite, también sin cobertura.
 
-**Demo:** _(enlace de GitHub Pages)_
+**Demo:** <https://orioldecaldas.github.io/cimas/>
 
 <p>
   <img src="docs/mapa.jpg" alt="Mapa con las cimas sobre imagen de satélite" width="300">
