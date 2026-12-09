@@ -1,0 +1,422 @@
+{
+ "La Mola": [
+  41.6412902,
+  2.0179188,
+  "1103.25",
+  "la Mola"
+ ],
+ "Turó de l'Home": [
+  41.7764861,
+  2.4348176,
+  "1705.8",
+  "Turó de l'Home"
+ ],
+ "Les Agudes": [
+  41.7893241,
+  2.4439459,
+  "1705.4",
+  "les Agudes"
+ ],
+ "Taga": [
+  42.2807611,
+  2.2098988,
+  "2039.90",
+  "Taga"
+ ],
+ "Pedraforca": [
+  42.2399434,
+  1.7029318,
+  "2506",
+  "Pollegó Superior"
+ ],
+ "Pic Vulturó": [
+  42.2857753,
+  1.6364247,
+  "2648.6",
+  "Vulturó"
+ ],
+ "Pic de la Dona": [
+  42.437496,
+  2.2610942,
+  "2702",
+  "Pic de la Dona"
+ ],
+ "Torreneules": [
+  42.3908856,
+  2.1962094,
+  "2713",
+  "Torreneules"
+ ],
+ "Bastiments": [
+  42.42688,
+  2.2308617,
+  "2880",
+  "Piolet de Bastiments"
+ ],
+ "Puigmal": [
+  42.3832668,
+  2.1167923,
+  "2909.94",
+  "Puigmal d'Err"
+ ],
+ "Sant Jeroni": [
+  41.605372,
+  1.8115033,
+  "1237.6",
+  "Sant Jeroni"
+ ],
+ "Montcau": [
+  41.6749418,
+  2.0046414,
+  "1056",
+  "Montcau"
+ ],
+ "Matagalls": [
+  41.8087979,
+  2.3827185,
+  "1697.2",
+  "Matagalls"
+ ],
+ "Costabona": [
+  42.4168911,
+  2.3439181,
+  "2464.73",
+  "Costabona"
+ ],
+ "Gra de Fajol": [
+  42.4132936,
+  2.2596558,
+  "2566",
+  "Gra de Fajol Petit"
+ ],
+ "Puigllançada": [
+  42.3004845,
+  1.9355066,
+  "2409.2",
+  "Puigllançada"
+ ],
+ "Puigpedrós": [
+  42.4875899,
+  1.76186,
+  "2915",
+  "Puigpedrós"
+ ],
+ "Tossa Plana de Lles": [
+  42.468233,
+  1.6565494,
+  "2904.9",
+  "Tossa Plana de Lles"
+ ],
+ "Pica d'Estats": [
+  42.666952,
+  1.3978986,
+  "3143.45",
+  "Pica d'Estats / Pique d'Estats"
+ ],
+ "Montardo": [
+  42.6333384,
+  0.8753441,
+  "2833.2",
+  "Montardo"
+ ],
+ "Comaloforno": [
+  42.5913788,
+  0.827831,
+  "3029.2",
+  "Pic de Comaloforno"
+ ],
+ "Besiberri Nord": [
+  42.605262,
+  0.8263044,
+  "3008.3",
+  "Besiberri Nord"
+ ],
+ "Gran Encantat": [
+  42.5698648,
+  1.0164145,
+  "2734.3",
+  "Petit Encantat"
+ ],
+ "Tuc de Mulleres": [
+  42.6294706,
+  0.6985652,
+  "3010.1",
+  "Tuc de Molières"
+ ],
+ "Turbón": [
+  42.418221,
+  0.5143035,
+  "2346",
+  "Turbonet"
+ ],
+ "Montsec d'Ares": [
+  42.0398347,
+  0.7665147,
+  "1675.4",
+  "Sant Alís"
+ ],
+ "Puig Major": [
+  39.8072082,
+  2.7940933,
+  "1436",
+  "Puig Major"
+ ],
+ "Aneto": [
+  42.6311462,
+  0.6566507,
+  "3404",
+  "Tuca d'Aneto / Maladeta de Corones"
+ ],
+ "Posets": [
+  42.6546289,
+  0.4352271,
+  "3368.60",
+  "Tuca de Posets"
+ ],
+ "Monte Perdido": [
+  42.6755485,
+  0.0343568,
+  "3349",
+  "Punta de Treserols / Monte Perdido"
+ ],
+ "Cilindro de Marboré": [
+  42.6810391,
+  0.020907,
+  "3194",
+  "Pundeta de Peña Roya"
+ ],
+ "Perdiguero": [
+  42.6919482,
+  0.5188552,
+  "3222",
+  "Pic Perdiguère / Tuca de'l Perdiguero"
+ ],
+ "Balaitús": [
+  42.8389387,
+  -0.290257,
+  "3146",
+  "Pic du Balaïtous"
+ ],
+ "Cotiella": [
+  42.5119837,
+  0.3197771,
+  "2912",
+  "Cotiella"
+ ],
+ "Collarada": [
+  42.7179981,
+  -0.4792142,
+  "2684",
+  "Campanils de Collarada"
+ ],
+ "Bisaurín": [
+  42.788488,
+  -0.640004,
+  "2670",
+  "Punta Bisaurín"
+ ],
+ "Mesa de los Tres Reyes": [
+  42.9193893,
+  -0.7274923,
+  "2446",
+  "Hiru Erregeen Mahaia"
+ ],
+ "Moncayo": [
+  41.7871633,
+  -1.8397104,
+  "2314.30",
+  "Moncayo"
+ ],
+ "Torrecerredo": [
+  43.1977598,
+  -4.8528675,
+  "2649.23",
+  "Torre Cerredo"
+ ],
+ "Picu Urriellu": [
+  43.200834,
+  -4.8177018,
+  "2518",
+  "Picu Urriellu"
+ ],
+ "Peña Santa de Castilla": [
+  43.2019178,
+  -4.9622805,
+  "2596",
+  "Peña Santa"
+ ],
+ "Peña Vieja": [
+  43.1740373,
+  -4.8100972,
+  "2614",
+  "Peña Vieja"
+ ],
+ "Peña Prieta": [
+  43.0238307,
+  -4.7300002,
+  "2539.10",
+  "Peña Prieta"
+ ],
+ "Curavacas": [
+  42.9763678,
+  -4.6739641,
+  "2524",
+  "Curavacas"
+ ],
+ "Espigüete": [
+  42.9449059,
+  -4.7915604,
+  "2443",
+  "Espigüete cima Este"
+ ],
+ "Peña Ubiña": [
+  43.0018912,
+  -5.951247,
+  "2194",
+  "Peña Ubiña Pequeña"
+ ],
+ "Aitxuri": [
+  42.9535148,
+  -2.3268535,
+  "1508",
+  "Aitxuri"
+ ],
+ "Teleno": [
+  42.3459078,
+  -6.3937408,
+  "2183",
+  "Teleno"
+ ],
+ "Peñalara": [
+  40.8500369,
+  -3.9560669,
+  "2428",
+  "Peñalara"
+ ],
+ "Almanzor": [
+  40.2460269,
+  -5.2974805,
+  "2592",
+  "Pico Almanzor"
+ ],
+ "Pico de Urbión": [
+  42.0114403,
+  -2.8784815,
+  "2228",
+  "Urbión"
+ ],
+ "Penyagolosa": [
+  40.2227596,
+  -0.3497418,
+  "1815",
+  "Penyagolosa"
+ ],
+ "Aitana": [
+  38.6495611,
+  -0.2661289,
+  "1559.40",
+  "Aitana"
+ ],
+ "La Sagra": [
+  37.9500642,
+  -2.5653782,
+  "2386",
+  "La Sagra"
+ ],
+ "Mulhacén": [
+  37.0533806,
+  -3.3115572,
+  "3479",
+  "Pico de Mulhacén"
+ ],
+ "Veleta": [
+  37.0560211,
+  -3.3656885,
+  "3396",
+  "Pico del Veleta"
+ ],
+ "Alcazaba": [
+  37.0678659,
+  -3.3011576,
+  "3369",
+  "La Alcazaba"
+ ],
+ "Comapedrosa": [
+  42.591799,
+  1.4436614,
+  "2943",
+  "Pic de Comapedrosa"
+ ],
+ "Pic de l'Estanyó": [
+  42.6086785,
+  1.5926138,
+  "2915",
+  "Pic de l'Estanyó"
+ ],
+ "Pic de Médécourbe": [
+  42.6037228,
+  1.4419909,
+  "2914",
+  "Pic de Medacorba / Pic de Médécourbe"
+ ],
+ "Pic de Tristaina": [
+  42.6534646,
+  1.4937916,
+  "2878",
+  "Pic de Tristagne / Pic de Tristaina"
+ ],
+ "Pic de Casamanya": [
+  42.5873712,
+  1.570299,
+  "2757",
+  "Casamanya Nord"
+ ],
+ "Pic Negre d'Envalira": [
+  42.5184518,
+  1.7224663,
+  "2815.8",
+  "Pic Negre d'Envalira"
+ ],
+ "Vignemale": [
+  42.773943,
+  -0.1473437,
+  "3298",
+  "Vignemale"
+ ],
+ "Néouvielle": [
+  42.8353661,
+  0.1151204,
+  "3091",
+  "Pic de Néouvielle"
+ ],
+ "Pic du Midi de Bigorre": [
+  42.9367764,
+  0.1416107,
+  "2877",
+  "Pic du Midi de Bigorre"
+ ],
+ "Pic du Midi d'Ossau": [
+  42.8430012,
+  -0.4380593,
+  "2884",
+  "Pic du Midi d'Ossau"
+ ],
+ "Pic Carlit": [
+  42.569841,
+  1.932093,
+  "2921",
+  "Pic Carlit"
+ ],
+ "Canigó": [
+  42.5189047,
+  2.4565596,
+  "2784.66",
+  "Pic du Canigou"
+ ],
+ "Mont Blanc": [
+  45.8327056,
+  6.8651706,
+  "4807.3",
+  "Mont Blanc / Monte Bianco"
+ ]
+}

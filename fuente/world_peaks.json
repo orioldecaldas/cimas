@@ -1,0 +1,1026 @@
+[
+{
+"name": "Everest",
+"ele": 8849,
+"lat": 27.988055555555555,
+"lon": 86.925,
+"cc": "NP",
+"range": "Himalaya",
+"sub": "techo del mundo",
+"win": 22,
+"qid": "Q513",
+"p18": [
+"Mount Everest as seen from Drukair2 PLW edit.jpg"
+],
+"p373": "Mount Everest",
+"sites": {
+"enwiki": "Mount Everest",
+"eswiki": "Monte Everest",
+"frwiki": "Everest"
+}
+},
+{
+"name": "K2",
+"ele": 8611,
+"lat": 35.881111111111,
+"lon": 76.513333333333,
+"cc": "PK",
+"range": "Karakórum",
+"sub": "la montaña salvaje",
+"win": 20,
+"qid": "Q43512",
+"p18": [
+"K2 2006b.jpg",
+"Chogori.jpg",
+"K - 2 at Day Time.jpg"
+],
+"p373": "K2",
+"sites": {
+"enwiki": "K2",
+"eswiki": "K2",
+"frwiki": "K2"
+}
+},
+{
+"name": "Kangchenjunga",
+"ele": 8586,
+"lat": 27.703003055555556,
+"lon": 88.14735305555556,
+"cc": "NP",
+"range": "Himalaya",
+"sub": "",
+"win": 20,
+"qid": "Q82019",
+"p18": [
+"Kangchenjunga, India.jpg"
+],
+"p373": "Kangchenjunga",
+"sites": {
+"enwiki": "Kangchenjunga",
+"eswiki": "Kanchenjunga",
+"frwiki": "Kangchenjunga"
+}
+},
+{
+"name": "Lhotse",
+"ele": 8516,
+"lat": 27.961666666667,
+"lon": 86.933333333333,
+"cc": "NP",
+"range": "Himalaya",
+"sub": "",
+"win": 18,
+"qid": "Q168702",
+"p18": [
+"LhotseMountain.jos.500pix.jpg"
+],
+"p373": "Lhotse",
+"sites": {
+"enwiki": "Lhotse",
+"eswiki": "Lhotse",
+"frwiki": "Lhotse"
+}
+},
+{
+"name": "Makalu",
+"ele": 8485,
+"lat": 27.889166666667,
+"lon": 87.088611111111,
+"cc": "NP",
+"range": "Himalaya",
+"sub": "",
+"win": 18,
+"qid": "Q169986",
+"p18": [
+"Makalu.jpg"
+],
+"p373": "Makalu",
+"sites": {
+"enwiki": "Makalu",
+"eswiki": "Makalu",
+"frwiki": "Makalu"
+}
+},
+{
+"name": "Cho Oyu",
+"ele": 8188,
+"lat": 28.094166666667,
+"lon": 86.660833333333,
+"cc": "NP",
+"range": "Himalaya",
+"sub": "",
+"win": 18,
+"qid": "Q170089",
+"p18": [
+"ChoOyu-fromGokyo.jpg"
+],
+"p373": "Cho Oyu",
+"sites": {
+"enwiki": "Cho Oyu",
+"eswiki": "Cho Oyu",
+"frwiki": "Cho Oyu"
+}
+},
+{
+"name": "Dhaulagiri",
+"ele": 8167,
+"lat": 28.696666666666665,
+"lon": 83.49,
+"cc": "NP",
+"range": "Himalaya",
+"sub": "",
+"win": 18,
+"qid": "Q165440",
+"p18": [
+"Dhaulagiri, Himalaya, Nepal.jpg"
+],
+"p373": "Dhaulagiri",
+"sites": {
+"enwiki": "Dhaulagiri",
+"eswiki": "Dhaulagiri",
+"frwiki": "Dhaulagiri"
+}
+},
+{
+"name": "Manaslu",
+"ele": 8163,
+"lat": 28.55,
+"lon": 84.559722222222,
+"cc": "NP",
+"range": "Himalaya",
+"sub": "",
+"win": 18,
+"qid": "Q170070",
+"p18": [
+"Mt Manaslu.jpg"
+],
+"p373": "Manaslu",
+"sites": {
+"enwiki": "Manaslu",
+"eswiki": "Manaslu",
+"frwiki": "Manaslu"
+}
+},
+{
+"name": "Nanga Parbat",
+"ele": 8126,
+"lat": 35.239166666667,
+"lon": 74.59,
+"cc": "PK",
+"range": "Himalaya",
+"sub": "",
+"win": 20,
+"qid": "Q130736",
+"p18": [
+"Nanga parbat, fairy medow, Pak by gul791.jpg"
+],
+"p373": "Nanga Parbat",
+"sites": {
+"enwiki": "Nanga Parbat",
+"eswiki": "Nanga Parbat",
+"frwiki": "Nanga Parbat"
+}
+},
+{
+"name": "Annapurna I",
+"ele": 8091,
+"lat": 28.596111111111,
+"lon": 83.820277777778,
+"cc": "NP",
+"range": "Himalaya",
+"sub": "",
+"win": 18,
+"qid": "Q159621",
+"p18": [
+"Annapurna I.jpg"
+],
+"p373": "Annapurna Himal",
+"sites": {
+"enwiki": "Annapurna (mountain range)",
+"eswiki": "Annapurna",
+"frwiki": "Annapurna"
+}
+},
+{
+"name": "Gasherbrum I",
+"ele": 8080,
+"lat": 35.724444444444,
+"lon": 76.696388888889,
+"cc": "PK",
+"range": "Karakórum",
+"sub": "",
+"win": 16,
+"qid": "Q187138",
+"p18": [
+"HiddenPeak.jpg"
+],
+"p373": "Gasherbrum I",
+"sites": {
+"enwiki": "Gasherbrum I",
+"eswiki": "Gasherbrum I",
+"frwiki": "Gasherbrum I"
+}
+},
+{
+"name": "Broad Peak",
+"ele": 8051,
+"lat": 35.810555555556,
+"lon": 76.568055555556,
+"cc": "PK",
+"range": "Karakórum",
+"sub": "",
+"win": 16,
+"qid": "Q180996",
+"p18": [
+"7 15 BroadPeak.jpg"
+],
+"p373": "Broad Peak",
+"sites": {
+"enwiki": "Broad Peak",
+"eswiki": "Broad Peak",
+"frwiki": "Broad Peak"
+}
+},
+{
+"name": "Gasherbrum II",
+"ele": 8035,
+"lat": 35.7575,
+"lon": 76.652777777778,
+"cc": "PK",
+"range": "Karakórum",
+"sub": "",
+"win": 16,
+"qid": "Q186853",
+"p18": [
+"Gasherbrum2.jpg"
+],
+"p373": "Gasherbrum II",
+"sites": {
+"enwiki": "Gasherbrum II",
+"eswiki": "Gasherbrum II",
+"frwiki": "Gasherbrum II"
+}
+},
+{
+"name": "Shishapangma",
+"ele": 8027,
+"lat": 28.352222222222,
+"lon": 85.779722222222,
+"cc": "CN",
+"range": "Himalaya",
+"sub": "",
+"win": 18,
+"qid": "Q105124",
+"p18": [
+"Shishapangma.jpg"
+],
+"p373": "Shishapangma",
+"sites": {
+"enwiki": "Shishapangma",
+"eswiki": "Shisha Pangma",
+"frwiki": "Shishapangma"
+}
+},
+{
+"name": "Ama Dablam",
+"ele": 6812,
+"lat": 27.861111111111,
+"lon": 86.861388888889,
+"cc": "NP",
+"range": "Himalaya",
+"sub": "",
+"win": 14,
+"qid": "Q451697",
+"p18": [
+"Himalayas, Ama Dablam, Nepal.jpg"
+],
+"p373": "Ama Dablam",
+"sites": {
+"enwiki": "Ama Dablam",
+"eswiki": "Ama Dablam",
+"frwiki": "Ama Dablam"
+}
+},
+{
+"name": "Kailash",
+"ele": 6638,
+"lat": 31.066944444444,
+"lon": 81.312777777778,
+"cc": "CN",
+"range": "Transhimalaya",
+"sub": "montaña sagrada",
+"win": 16,
+"qid": "Q229107",
+"p18": [
+"Kailash north.JPG",
+"Kailash-Barkha.jpg"
+],
+"p373": "Mount Kailash",
+"sites": {
+"enwiki": "Mount Kailash",
+"eswiki": "Monte Kailāsh",
+"frwiki": "Mont Kailash"
+}
+},
+{
+"name": "Aconcagua",
+"ele": 6961,
+"lat": -32.653055555555554,
+"lon": -70.01166666666667,
+"cc": "AR",
+"range": "Andes",
+"sub": "techo de América",
+"win": 20,
+"qid": "Q39739",
+"p18": [
+"Aconcagua2016.jpg"
+],
+"p373": "Aconcagua",
+"sites": {
+"enwiki": "Aconcagua",
+"eswiki": "Aconcagua",
+"frwiki": "Aconcagua"
+}
+},
+{
+"name": "Ojos del Salado",
+"ele": 6893,
+"lat": -27.10972222222222,
+"lon": -68.54138888888889,
+"cc": "AR",
+"range": "Andes",
+"sub": "volcán más alto",
+"win": 20,
+"qid": "Q233836",
+"p18": [
+"Ojos del Salado summit.jpg"
+],
+"p373": "Ojos del Salado",
+"sites": {
+"enwiki": "Ojos del Salado",
+"eswiki": "Nevado Ojos del Salado",
+"frwiki": "Nevado Ojos del Salado"
+}
+},
+{
+"name": "Huascarán",
+"ele": 6768,
+"lat": -9.1166666666667,
+"lon": -77.6,
+"cc": "PE",
+"range": "Cordillera Blanca",
+"sub": "techo de Perú",
+"win": 18,
+"qid": "Q200935",
+"p18": [
+"Huascaran norte.JPG",
+"NevadoHuascaran.jpg",
+"Huascaran.JPG",
+"Nevado Huascaran.jpg",
+"Huascaran-norte.jpg"
+],
+"p373": "Huascarán",
+"sites": {
+"enwiki": "Huascarán",
+"eswiki": "Huascarán",
+"frwiki": "Huascarán"
+}
+},
+{
+"name": "Illimani",
+"ele": 6438,
+"lat": -16.633333333333,
+"lon": -67.790833333333,
+"cc": "BO",
+"range": "Cordillera Real",
+"sub": "",
+"win": 18,
+"qid": "Q148521",
+"p18": [
+"Bolivia illimani.png"
+],
+"p373": "Nevado Illimani",
+"sites": {
+"enwiki": "Illimani",
+"eswiki": "Illimani",
+"frwiki": "Nevado Illimani"
+}
+},
+{
+"name": "Chimborazo",
+"ele": 6263,
+"lat": -1.4691666666667,
+"lon": -78.8175,
+"cc": "EC",
+"range": "Andes",
+"sub": "",
+"win": 18,
+"qid": "Q14081",
+"p18": [
+"Volcán Chimborazo desde Riobamba.jpg"
+],
+"p373": "Chimborazo",
+"sites": {
+"enwiki": "Chimborazo",
+"eswiki": "Volcán Chimborazo",
+"frwiki": "Chimborazo (volcan)"
+}
+},
+{
+"name": "Alpamayo",
+"ele": 5947,
+"lat": -8.8791666666667,
+"lon": -77.653333333333,
+"cc": "PE",
+"range": "Cordillera Blanca",
+"sub": "",
+"win": 14,
+"qid": "Q829688",
+"p18": [
+"Alpamayo.jpg",
+"Alpamayo 12.jpg"
+],
+"p373": "Alpamayo",
+"sites": {
+"enwiki": "Alpamayo",
+"eswiki": "Alpamayo",
+"frwiki": "Alpamayo"
+}
+},
+{
+"name": "Cotopaxi",
+"ele": 5897,
+"lat": -0.68055555555556,
+"lon": -78.437777777778,
+"cc": "EC",
+"range": "Andes",
+"sub": "",
+"win": 18,
+"qid": "Q181476",
+"p18": [
+"Vólcan Cotopaxi.jpg"
+],
+"p373": "Cotopaxi",
+"sites": {
+"enwiki": "Cotopaxi",
+"eswiki": "Volcán Cotopaxi",
+"frwiki": "Cotopaxi"
+}
+},
+{
+"name": "Fitz Roy",
+"ele": 3405,
+"lat": -49.271388888889,
+"lon": -73.043333333333,
+"cc": "AR",
+"range": "Patagonia",
+"sub": "",
+"win": 16,
+"qid": "Q215138",
+"p18": [
+"Fitz Roy 2.jpg"
+],
+"p373": "Mount Fitz Roy",
+"sites": {
+"enwiki": "Fitz Roy",
+"eswiki": "Monte Fitz Roy",
+"frwiki": "Fitz Roy"
+}
+},
+{
+"name": "Denali",
+"ele": 6190,
+"lat": 63.06916666666667,
+"lon": -151.0063888888889,
+"cc": "US",
+"range": "Cordillera de Alaska",
+"sub": "techo de Norteamérica",
+"win": 22,
+"qid": "Q130018",
+"p18": [
+"Wonder Lake and Denali.jpg"
+],
+"p373": "Denali",
+"sites": {
+"enwiki": "Denali",
+"eswiki": "Denali",
+"frwiki": "Mont McKinley"
+}
+},
+{
+"name": "Monte Logan",
+"ele": 5959,
+"lat": 60.567222222222,
+"lon": -140.40277777778,
+"cc": "CA",
+"range": "San Elías",
+"sub": "techo de Canadá",
+"win": 20,
+"qid": "Q120306",
+"p18": [
+"Mount Logan.jpg"
+],
+"p373": "Mount Logan",
+"sites": {
+"enwiki": "Mount Logan",
+"eswiki": "Monte Logan",
+"frwiki": "Mont Logan"
+}
+},
+{
+"name": "Pico de Orizaba",
+"ele": 5636,
+"lat": 19.03,
+"lon": -97.27,
+"cc": "MX",
+"range": "Eje Volcánico",
+"sub": "techo de México",
+"win": 18,
+"qid": "Q238147",
+"p18": [
+"Pico de Orizaba desde Hidalgo, Puebla.jpg"
+],
+"p373": "Citlaltépetl",
+"sites": {
+"enwiki": "Pico de Orizaba",
+"eswiki": "Citlaltépetl",
+"frwiki": "Pic d'Orizaba"
+}
+},
+{
+"name": "Monte Whitney",
+"ele": 4421,
+"lat": 36.57861111111111,
+"lon": -118.29194444444444,
+"cc": "US",
+"range": "Sierra Nevada (EE. UU.)",
+"sub": "",
+"win": 14,
+"qid": "Q235539",
+"p18": [
+"Mount Whitney 2003-03-25.jpg"
+],
+"p373": "Mount Whitney",
+"sites": {
+"enwiki": "Mount Whitney",
+"eswiki": "Monte Whitney",
+"frwiki": "Mont Whitney"
+}
+},
+{
+"name": "Monte Rainier",
+"ele": 4392,
+"lat": 46.85166666666667,
+"lon": -121.76027777777777,
+"cc": "US",
+"range": "Cascadas",
+"sub": "",
+"win": 20,
+"qid": "Q194057",
+"p18": [
+"Mount Rainier 5917s.JPG",
+"00 0489 Mount Rainier - Washington USA.jpg",
+"Rainier Aerial West Close Washington Mar23 R16 07149.jpg"
+],
+"p373": "Mount Rainier",
+"sites": {
+"enwiki": "Mount Rainier",
+"eswiki": "Monte Rainier",
+"frwiki": "Mont Rainier"
+}
+},
+{
+"name": "Kilimanjaro",
+"ele": 5895,
+"lat": -3.0758333333333,
+"lon": 37.353333333333,
+"cc": "TZ",
+"range": "Kibo",
+"sub": "techo de África",
+"win": 24,
+"qid": "Q4126733",
+"p18": [
+"Kibo summit of Mt Kilimanjaro 001.JPG"
+],
+"p373": null,
+"sites": {
+"enwiki": "Mount Kilimanjaro climbing routes"
+}
+},
+{
+"name": "Monte Kenia",
+"ele": 5199,
+"lat": -0.12388888888889,
+"lon": 37.336666666667,
+"cc": "KE",
+"range": "Kenia",
+"sub": "",
+"win": 16,
+"qid": "Q1639468",
+"p18": [
+"MtKenyaMackinder.jpg",
+"Mount Kenya and the Gregory Glacier.jpg"
+],
+"p373": "Mount Kenya National Park",
+"sites": {
+"enwiki": "Mount Kenya National Park",
+"eswiki": "Parque nacional del Monte Kenia",
+"frwiki": "Parc national du Mont Kenya"
+}
+},
+{
+"name": "Toubkal",
+"ele": 4167,
+"lat": 31.061944444444,
+"lon": -7.9161111111111,
+"cc": "MA",
+"range": "Alto Atlas",
+"sub": "techo del norte de África",
+"win": 14,
+"qid": "Q503433",
+"p18": [
+"Toubkal 7.90965W 31.05231N.jpg"
+],
+"p373": "Jbel Toubkal",
+"sites": {
+"enwiki": "Toubkal",
+"eswiki": "Monte Tubqal",
+"frwiki": "Djebel Toubkal"
+}
+},
+{
+"name": "Elbrus",
+"ele": 5642,
+"lat": 43.355,
+"lon": 42.43917,
+"cc": "RU",
+"range": "Cáucaso",
+"sub": "techo de Europa",
+"win": 18,
+"qid": "Q64144061",
+"p18": [],
+"p373": null,
+"sites": {}
+},
+{
+"name": "Ararat",
+"ele": 5137,
+"lat": 39.70194444444444,
+"lon": 44.29833333333333,
+"cc": "TR",
+"range": "Anatolia",
+"sub": "",
+"win": 20,
+"qid": "Q72303",
+"p18": [
+"NEO ararat big.jpg",
+"Mount Ararat and the Araratian plain (cropped).jpg",
+"00 2399 Mount Ararat, Turkey.jpg"
+],
+"p373": "Mount Ararat",
+"sites": {
+"enwiki": "Mount Ararat",
+"eswiki": "Monte Ararat",
+"frwiki": "Mont Ararat"
+}
+},
+{
+"name": "Damavand",
+"ele": 5610,
+"lat": 35.955277777778,
+"lon": 52.109166666667,
+"cc": "IR",
+"range": "Alborz",
+"sub": "",
+"win": 18,
+"qid": "Q40758",
+"p18": [
+"981012-Damavand-South-IMG 9861-2.jpg"
+],
+"p373": "Mount Damavand",
+"sites": {
+"enwiki": "Mount Damavand",
+"eswiki": "Damavand",
+"frwiki": "Mont Damavand"
+}
+},
+{
+"name": "Mont Blanc",
+"ele": 4806,
+"lat": 45.83277777777778,
+"lon": 6.865,
+"cc": "FR",
+"range": "Alpes",
+"sub": "techo de los Alpes",
+"win": 18,
+"qid": "Q583",
+"p18": [
+"Panorama of Mont Blanc du Tacul, Mont Maudit and Mont Blanc from Aiguille du Midi, Chamonix, Haute-Savoie.jpg"
+],
+"p373": "Mont Blanc",
+"sites": {
+"enwiki": "Mont Blanc",
+"eswiki": "Mont Blanc",
+"frwiki": "Mont Blanc"
+}
+},
+{
+"name": "Monte Rosa",
+"ele": 4634,
+"lat": 45.9369238,
+"lon": 7.866757,
+"cc": "CH",
+"range": "Alpes",
+"sub": "Dufourspitze",
+"win": 16,
+"qid": "Q3403",
+"p18": [
+"MonteRosaWestseite gesehenVomGornergrat.JPG"
+],
+"p373": "Dufourspitze",
+"sites": {
+"enwiki": "Dufourspitze",
+"eswiki": "Pico Dufour",
+"frwiki": "Pointe Dufour"
+}
+},
+{
+"name": "Cervino",
+"ele": 4478,
+"lat": 45.97638888888889,
+"lon": 7.658611111111111,
+"cc": "CH",
+"range": "Alpes",
+"sub": "Matterhorn",
+"win": 14,
+"qid": "Q1374",
+"p18": [
+"0 106 Walliser Alpen - Matterhorn.jpg",
+"00 106 0609 Matterhorn - Schweizer Seite.jpg",
+"Cervino cloud.jpg"
+],
+"p373": "Matterhorn",
+"sites": {
+"enwiki": "Matterhorn",
+"eswiki": "Cervino",
+"frwiki": "Cervin"
+}
+},
+{
+"name": "Eiger",
+"ele": 3967,
+"lat": 46.577607529,
+"lon": 8.005286822,
+"cc": "CH",
+"range": "Alpes Berneses",
+"sub": "",
+"win": 14,
+"qid": "Q4425",
+"p18": [
+"Eiger Nordwand - panoramio (1).jpg",
+"00 3442 Grindelwald - Eiger (Schweiz).jpg",
+"Mount Eiger cloudy.jpg"
+],
+"p373": "Eiger",
+"sites": {
+"enwiki": "Eiger",
+"eswiki": "Eiger",
+"frwiki": "Eiger"
+}
+},
+{
+"name": "Grossglockner",
+"ele": 3798,
+"lat": 47.074528,
+"lon": 12.69385,
+"cc": "AT",
+"range": "Alpes",
+"sub": "techo de Austria",
+"win": 14,
+"qid": "Q3388",
+"p18": [
+"Großglockner1.jpg"
+],
+"p373": "Großglockner",
+"sites": {
+"enwiki": "Grossglockner",
+"eswiki": "Grossglockner",
+"frwiki": "Großglockner"
+}
+},
+{
+"name": "Triglav",
+"ele": 2864,
+"lat": 46.378333,
+"lon": 13.836667,
+"cc": "SI",
+"range": "Alpes Julianos",
+"sub": "",
+"win": 14,
+"qid": "Q1024",
+"p18": [
+"Triglav.jpg"
+],
+"p373": "Triglav",
+"sites": {
+"enwiki": "Triglav",
+"eswiki": "Triglav",
+"frwiki": "Triglav"
+}
+},
+{
+"name": "Etna",
+"ele": 3357,
+"lat": 37.7508345148182,
+"lon": 14.993220288812111,
+"cc": "IT",
+"range": "Sicilia",
+"sub": "volcán activo",
+"win": 22,
+"qid": "Q16990",
+"p18": [
+"View of Mount Etna from Reggio Calabria - Italy - 10 Feb. 2017 - (1).jpg",
+"EtnaAvió.JPG"
+],
+"p373": "Mount Etna",
+"sites": {
+"enwiki": "Mount Etna",
+"eswiki": "Etna",
+"frwiki": "Etna"
+}
+},
+{
+"name": "Olimpo",
+"ele": 2918,
+"lat": 40.083333333333336,
+"lon": 22.35,
+"cc": "GR",
+"range": "Grecia",
+"sub": "",
+"win": 14,
+"qid": "Q80344",
+"p18": [
+"Mt Olympus aerial 2.jpg"
+],
+"p373": "Mount Olympus",
+"sites": {
+"enwiki": "Mount Olympus",
+"eswiki": "Olimpo",
+"frwiki": "Mont Olympe"
+}
+},
+{
+"name": "Ben Nevis",
+"ele": 1345,
+"lat": 56.796891,
+"lon": -5.003675,
+"cc": "GB",
+"range": "Highlands",
+"sub": "techo del Reino Unido",
+"win": 12,
+"qid": "Q104674",
+"p18": [
+"Ben nevis.jpg"
+],
+"p373": "Ben Nevis",
+"sites": {
+"enwiki": "Ben Nevis",
+"eswiki": "Ben Nevis",
+"frwiki": "Ben Nevis"
+}
+},
+{
+"name": "Galdhøpiggen",
+"ele": 2469,
+"lat": 61.633333333333,
+"lon": 8.3,
+"cc": "NO",
+"range": "Jotunheimen",
+"sub": "techo de Escandinavia",
+"win": 14,
+"qid": "Q203942",
+"p18": [
+"Galdhopiggen 2004.jpg"
+],
+"p373": "Galdhøpiggen",
+"sites": {
+"enwiki": "Galdhøpiggen",
+"eswiki": "Galdhøpiggen",
+"frwiki": "Galdhøpiggen"
+}
+},
+{
+"name": "Monte Fuji",
+"ele": 3776,
+"lat": 35.36055555555556,
+"lon": 138.7275,
+"cc": "JP",
+"range": "Honshu",
+"sub": "techo de Japón",
+"win": 22,
+"qid": "Q39231",
+"p18": [
+"Kodaki fuji frm shojinko refurb.jpg"
+],
+"p373": "Mount Fuji",
+"sites": {
+"enwiki": "Mount Fuji",
+"eswiki": "Monte Fuji",
+"frwiki": "Mont Fuji"
+}
+},
+{
+"name": "Kinabalu",
+"ele": 4095,
+"lat": 6.075,
+"lon": 116.5586111111111,
+"cc": "MY",
+"range": "Borneo",
+"sub": "",
+"win": 14,
+"qid": "Q60967",
+"p18": [
+"Kinabalu Sabah Borneo Kampong Kundasang 2.jpg"
+],
+"p373": "Mount Kinabalu",
+"sites": {
+"enwiki": "Mount Kinabalu",
+"eswiki": "Monte Kinabalu",
+"frwiki": "Mont Kinabalu"
+}
+},
+{
+"name": "Puncak Jaya",
+"ele": 4884,
+"lat": -4.0833333333333,
+"lon": 137.18333333333,
+"cc": "ID",
+"range": "Sudirman",
+"sub": "techo de Oceanía",
+"win": 16,
+"qid": "Q1045888",
+"p18": [
+"Puncakjaya.jpg"
+],
+"p373": "Puncak Jaya",
+"sites": {
+"enwiki": "Puncak Jaya",
+"eswiki": "Jaya",
+"frwiki": "Puncak Jaya"
+}
+},
+{
+"name": "Aoraki",
+"ele": 3724,
+"lat": -43.595,
+"lon": 170.14194444444445,
+"cc": "NZ",
+"range": "Alpes del Sur",
+"sub": "Mount Cook",
+"win": 16,
+"qid": "Q5059",
+"p18": [
+"Aoraki - Mt Cook, Aoraki - Mount Cook National Park, New Zealand.jpg",
+"00 1286 New Zealand Alps - Mount Cook (Māori \"Aoraki\").jpg",
+"00 0985 Mount Cook - New Zealand Alps.jpg",
+"00 1814 Mount Cook - NZ Southern Alps.jpg"
+],
+"p373": "Aoraki / Mount Cook",
+"sites": {
+"enwiki": "Aoraki / Mount Cook",
+"eswiki": "Monte Cook",
+"frwiki": "Aoraki/Mont Cook"
+}
+},
+{
+"name": "Kosciuszko",
+"ele": 2228,
+"lat": -36.456,
+"lon": 148.2635,
+"cc": "AU",
+"range": "Alpes Australianos",
+"sub": "techo de Australia",
+"win": 14,
+"qid": null
+},
+{
+"name": "Vinson",
+"ele": 4892,
+"lat": -78.52555555555556,
+"lon": -85.61722222222222,
+"cc": "AQ",
+"range": "Ellsworth",
+"sub": "techo de la Antártida",
+"win": 20,
+"qid": "Q163758",
+"p18": [
+"Mount Vinson from NW at Vinson Plateau by Christian Stangl (flickr).jpg"
+],
+"p373": "Vinson Massif",
+"sites": {
+"enwiki": "Vinson Massif",
+"eswiki": "Macizo Vinson",
+"frwiki": "Massif Vinson"
+}
+}
+]

@@ -1,0 +1,32 @@
+# --- Capturas y logs de pruebas ---
+/t*.png
+/t*.png.log
+*.log
+fuente/logo3d_*.png
+
+# --- Versiones antiguas e imágenes de diseño sueltas ---
+/cimas.html
+/icono-cimas*.png
+/ruta-gallina-pelada-sin-tiempo.png
+fuente/iconos_antiguos/
+fuente/app2.html
+fuente/assemble.py
+
+# --- Generado por los scripts (se reconstruye) ---
+fuente/site/
+fuente/__pycache__/
+__pycache__/
+
+# --- Cachés y descargas en bruto (Wikidata, OSM, Wikimedia) ---
+fuente/wk_cache/
+fuente/fotos/
+fuente/api_cache.json
+fuente/osm_wiki.json
+fuente/wd_entities.json
+fuente/wd_peaks.tsv
+fuente/photo_cands.json
+fuente/world_photo_cands.json
+fuente/wikiloc_raw.json
+
+# --- Local ---
+.claude/

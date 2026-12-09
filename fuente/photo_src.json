@@ -1,0 +1,1262 @@
+{
+ "la-mola": {
+  "qid": "Q1844624",
+  "how": "osm d=0.00 la Mola la Mola",
+  "p18": [],
+  "sites": {}
+ },
+ "turo-de-l-home": {
+  "qid": "Q4893362",
+  "how": "osm d=0.00 Turó de l'Home Turó de l'Home",
+  "p18": [
+   "Observatori Turo de l'Home.JPG"
+  ],
+  "sites": {
+   "cawiki": "Turó de l'Home",
+   "enwiki": "Turó de l'Home",
+   "eswiki": "Turó de l'Home",
+   "euwiki": "Turó de l'Home",
+   "frwiki": "Turó de l'Home"
+  }
+ },
+ "les-agudes": {
+  "qid": "Q6529125",
+  "how": "osm d=0.00 les Agudes les Agudes",
+  "p18": [
+   "Les Agudes des del coll de Revell.jpg"
+  ],
+  "sites": {
+   "cawiki": "Les Agudes (Massís del Montseny)",
+   "enwiki": "Les Agudes",
+   "eswiki": "Les Agudes",
+   "euwiki": "Les Agudes (Montsenyko mendigunea)"
+  }
+ },
+ "taga": {
+  "qid": "Q8538568",
+  "how": "osm d=0.00 Taga Taga",
+  "p18": [
+   "Taga3.jpg"
+  ],
+  "sites": {
+   "cawiki": "Taga",
+   "eswiki": "Taga (Pirineos)"
+  }
+ },
+ "cogullo-d-estela": {
+  "qid": "Q11914430",
+  "how": "osm d=0.00 Cogulló d'Estela Cogulló d'Estela",
+  "p18": [],
+  "sites": {}
+ },
+ "pedraforca": {
+  "qid": "Q60847493",
+  "how": "osm d=0.00 Pollegó Superior Pollegó Superior",
+  "p18": [
+   "Pedraforca desde castell-01.JPG"
+  ],
+  "sites": {
+   "cawiki": "Pollegó Superior",
+   "frwiki": "Pollegó Superior"
+  }
+ },
+ "pic-vulturo": {
+  "qid": "Q2693141",
+  "how": "osm d=0.00 Vulturó Vulturó",
+  "p18": [
+   "PUIG DE LA CANAL BARIDANA - CADÍ - IB-573.JPG"
+  ],
+  "sites": {
+   "cawiki": "Vulturó",
+   "enwiki": "Vulturó",
+   "eswiki": "Vulturó",
+   "frwiki": "Vulturó"
+  }
+ },
+ "pic-de-la-dona": {
+  "qid": "Q384203",
+  "how": "osm d=0.00 Pic de la Dona Pic de la Dona",
+  "p18": [
+   "Pic de la Dona i portella de Mentet des del coll de la Marrana.jpg"
+  ],
+  "sites": {
+   "cawiki": "Pic de la Dona",
+   "enwiki": "Pic de la Dona",
+   "eswiki": "Pico de la Dona",
+   "frwiki": "Pic de la Dona"
+  }
+ },
+ "torreneules": {
+  "qid": "Q7827019",
+  "how": "osm d=0.00 Torreneules Torreneules",
+  "p18": [
+   "Pic del Torreneules.JPG"
+  ],
+  "sites": {
+   "cawiki": "Torreneules",
+   "enwiki": "Torreneules"
+  }
+ },
+ "bastiments": {
+  "qid": "Q3138291",
+  "how": "osm d=0.00 Bastiments Bastiments",
+  "p18": [
+   "Bastiments.jpg"
+  ],
+  "sites": {
+   "cawiki": "Pic de Bastiments",
+   "enwiki": "Bastiments",
+   "eswiki": "Pico de Bastiments",
+   "euwiki": "Pic de Bastiments",
+   "frwiki": "Pic du Géant"
+  }
+ },
+ "puigmal": {
+  "qid": "Q17477",
+  "how": "osm d=0.00 Puigmal d'Err Puigmal d'Er",
+  "p18": [],
+  "sites": {}
+ },
+ "sant-jeroni": {
+  "qid": "Q7419090",
+  "how": "osm d=0.00 Sant Jeroni Sant Jeroni",
+  "p18": [
+   "Sant Jeroni El Moro i Cavall Bernat (vist des de Tebaida).JPG"
+  ],
+  "sites": {
+   "cawiki": "Sant Jeroni (Montserrat)",
+   "enwiki": "Sant Jeroni (el Bruc)",
+   "eswiki": "San Jerónimo (Montserrat)",
+   "euwiki": "Sant Jeroni (Montserrat)",
+   "glwiki": "Sant Jeroni (Montserrat)"
+  }
+ },
+ "montcau": {
+  "qid": "Q4895920",
+  "how": "osm d=0.00 Montcau Montcau",
+  "p18": [
+   "El Montcau.jpg"
+  ],
+  "sites": {
+   "cawiki": "El Montcau",
+   "enwiki": "Montcau",
+   "eswiki": "El Montcau"
+  }
+ },
+ "matagalls": {
+  "qid": "Q6785970",
+  "how": "osm d=0.00 Matagalls Matagalls",
+  "p18": [
+   "Cim matagalls.JPG"
+  ],
+  "sites": {
+   "cawiki": "Matagalls",
+   "enwiki": "Matagalls",
+   "eswiki": "Matagalls",
+   "euwiki": "Matagalls",
+   "frwiki": "Matagalls"
+  }
+ },
+ "costabona": {
+  "qid": "Q3382362",
+  "how": "osm d=0.00 Costabona Costabona Pic de Costabonne",
+  "p18": [
+   "Costabona.jpg"
+  ],
+  "sites": {
+   "cawiki": "Costabona",
+   "enwiki": "Costabona",
+   "frwiki": "Pic de Costabonne"
+  }
+ },
+ "gra-de-fajol": {
+  "qid": "Q5590537",
+  "how": "osm d=0.00 Gra de Fajol Gra de Fajol",
+  "p18": [
+   "Gra de Fajol des del refugi d'Ull de Ter.JPG"
+  ],
+  "sites": {
+   "cawiki": "Gra de Fajol",
+   "enwiki": "Gra de Fajol"
+  }
+ },
+ "puigllancada": {
+  "qid": "Q7259037",
+  "how": "osm d=0.00 Puigllançada Puigllançada",
+  "p18": [
+   "Tossa alp puigllançada.JPG"
+  ],
+  "sites": {
+   "cawiki": "Puigllançada",
+   "enwiki": "Puigllançada"
+  }
+ },
+ "puigpedros": {
+  "qid": "Q968445",
+  "how": "osm d=0.00 Puigpedrós Puigpedrós",
+  "p18": [
+   "Puigpedrós.jpg"
+  ],
+  "sites": {
+   "cawiki": "Puigpedrós",
+   "enwiki": "Puigpedrós",
+   "eswiki": "Puig Pedrós",
+   "euwiki": "Puigpedrós",
+   "frwiki": "Puig de Campcardós",
+   "glwiki": "Puigpedrós"
+  }
+ },
+ "tossa-plana-de-lles": {
+  "qid": "Q11941543",
+  "how": "osm d=0.00 Tossa Plana de Lles Tossa Plana de Lles",
+  "p18": [],
+  "sites": {}
+ },
+ "pica-d-estats": {
+  "qid": "Q1537733",
+  "how": "osm d=0.00 Pica d'Estats / Pique d'Estats Pica d'Es",
+  "p18": [],
+  "sites": {}
+ },
+ "montardo": {
+  "qid": "Q3176503",
+  "how": "osm d=0.00 Montardo Montardo Montardo",
+  "p18": [
+   "Cim del Montardo.jpg"
+  ],
+  "sites": {
+   "cawiki": "Montardo",
+   "eswiki": "Montardo",
+   "euwiki": "Montardo",
+   "frwiki": "Montardo"
+  }
+ },
+ "comaloforno": {
+  "qid": "Q2984642",
+  "how": "osm d=0.00 Pic de Comaloforno Pic de Comaloforno",
+  "p18": [
+   "P1030184 - Comaloformo.JPG"
+  ],
+  "sites": {
+   "cawiki": "Pic de Comaloforno",
+   "enwiki": "Comaloforno",
+   "eswiki": "Comaloforno",
+   "euwiki": "Comaloforno",
+   "frwiki": "Comaloforno"
+  }
+ },
+ "besiberri-nord": {
+  "qid": "Q4896265",
+  "how": "osm d=0.00 Besiberri Nord Besiberri Nord",
+  "p18": [
+   "P1100317 - Besiberri Nord.JPG"
+  ],
+  "sites": {
+   "cawiki": "Besiberri Nord",
+   "enwiki": "Besiberri Nord",
+   "eswiki": "Besiberri Norte",
+   "euwiki": "Ipar Besiberri"
+  }
+ },
+ "gran-encantat": {
+  "qid": "Q3053720",
+  "how": "osm d=0.00 Gran Encantat Gran Encantat",
+  "p18": [
+   "Els Encantats i l'Estany de Sant Maurici.png"
+  ],
+  "sites": {
+   "cawiki": "Els Encantats",
+   "enwiki": "Gran Encantat",
+   "eswiki": "Los Encantados",
+   "euwiki": "Els Encantats",
+   "frwiki": "Encantats"
+  }
+ },
+ "tuc-de-mulleres": {
+  "qid": "Q6743484",
+  "how": "osm d=0.00 Tuc de Molières Tuca de Mulleres / Cap d",
+  "p18": [
+   "TUC DE MOLIÈRES - VAL D'ARAN - IB-828.jpg"
+  ],
+  "sites": {
+   "cawiki": "Tuc de Molières",
+   "enwiki": "Tuc de Molières",
+   "eswiki": "Pico Mulleres",
+   "euwiki": "Tuc de Molières"
+  }
+ },
+ "turbon": {
+  "qid": "Q1324683",
+  "how": "osm d=0.02 Turbón",
+  "p18": [],
+  "sites": {}
+ },
+ "montsec-d-ares": {
+  "qid": "Q11937513",
+  "how": "osm d=1.41 Montsec de Garreta",
+  "p18": [],
+  "sites": {}
+ },
+ "puig-major": {
+  "qid": "Q587189",
+  "how": "osm d=0.00 Puig Major Puig Major",
+  "p18": [
+   "PuigMayorAvión2-edit.jpg"
+  ],
+  "sites": {
+   "cawiki": "Puig Major",
+   "enwiki": "Puig Major",
+   "eswiki": "Puig Mayor",
+   "euwiki": "Puig Major",
+   "frwiki": "Puig Major",
+   "glwiki": "Puig Major"
+  }
+ },
+ "aneto": {
+  "qid": "Q208081",
+  "how": "osm d=0.00 Tuca d'Aneto / Maladeta de Corones Tuca ",
+  "p18": [],
+  "sites": {}
+ },
+ "posets": {
+  "qid": "Q282981",
+  "how": "osm d=0.00 Tuca de Posets Tuca de Posets Pic de Pos",
+  "p18": [
+   "Pocets.jpg"
+  ],
+  "sites": {
+   "cawiki": "Posets",
+   "enwiki": "Pico Posets",
+   "eswiki": "Pico Posets",
+   "euwiki": "Posets",
+   "frwiki": "Posets",
+   "glwiki": "Posets"
+  }
+ },
+ "monte-perdido": {
+  "qid": "Q215662",
+  "how": "osm d=0.00 Punta de Treserols / Monte Perdido Punta",
+  "p18": [],
+  "sites": {}
+ },
+ "cilindro-de-marbore": {
+  "qid": "Q507593",
+  "how": "osm d=0.00 Mallo de Marmorés / Cilindro de Marboré ",
+  "p18": [
+   "Mallo de Marmorés, Uesca.jpg"
+  ],
+  "sites": {
+   "cawiki": "Cilindre de Marboré",
+   "enwiki": "Cilindro de Marboré",
+   "eswiki": "Pico Cilindro",
+   "euwiki": "Cilindro",
+   "frwiki": "Cylindre du Marboré",
+   "glwiki": "Pico Cilindro"
+  }
+ },
+ "perdiguero": {
+  "qid": "Q2746833",
+  "how": "osm d=0.00 Pic Perdiguère / Tuca de'l Perdiguero Tu",
+  "p18": [
+   "Pico Perdiguero 1.jpg"
+  ],
+  "sites": {
+   "cawiki": "Perdiguero",
+   "enwiki": "Perdiguero",
+   "eswiki": "Pico Perdiguero",
+   "euwiki": "Perdiguero",
+   "frwiki": "Pic Perdiguère",
+   "glwiki": "Pico Perdiguero"
+  }
+ },
+ "balaitus": {
+  "qid": "Q2298456",
+  "how": "osm d=0.00 Pic du Balaïtous Pico Moros/Balaitús Pic",
+  "p18": [],
+  "sites": {}
+ },
+ "cotiella": {
+  "qid": "Q5790190",
+  "how": "osm d=0.00 Cotiella",
+  "p18": [
+   "49.San Pietro. Cotiella.JPG"
+  ],
+  "sites": {
+   "cawiki": "Cotiella",
+   "eswiki": "Cotiella",
+   "euwiki": "Cotiella",
+   "frwiki": "Massif du Cotiella"
+  }
+ },
+ "collarada": {
+  "qid": "Q960756",
+  "how": "osm d=0.00 Peña Collarada Peña Collarada Collarada",
+  "p18": [
+   "Collarada desde Villanua.JPG"
+  ],
+  "sites": {
+   "cawiki": "Collarada",
+   "enwiki": "Collarada",
+   "eswiki": "Collarada",
+   "euwiki": "Collarada",
+   "frwiki": "Collarada"
+  }
+ },
+ "bisaurin": {
+  "qid": "Q2904601",
+  "how": "osm d=0.00 Punta Bisaurín Punta Bisaurín Bisaurín",
+  "p18": [
+   "5-cima bisaurin.jpg"
+  ],
+  "sites": {
+   "cawiki": "Punta Bisaurín",
+   "enwiki": "Bisaurin",
+   "eswiki": "Bisaurín",
+   "euwiki": "Bisaurin",
+   "frwiki": "Bisaurín"
+  }
+ },
+ "mesa-de-los-tres-reyes": {
+  "qid": "Q546180",
+  "how": "osm d=0.00 Hiru Erregeen Mahaia Meseta d'os Tres Re",
+  "p18": [
+   "Pic and table de trois rois.jpg"
+  ],
+  "sites": {
+   "cawiki": "Mesa de los Tres Reyes",
+   "enwiki": "Mesa de los Tres Reyes",
+   "eswiki": "Mesa de los Tres Reyes",
+   "euwiki": "Hiru Erregeen Mahaia",
+   "frwiki": "Table des Trois Rois"
+  }
+ },
+ "moncayo": {
+  "qid": "Q2330837",
+  "how": "osm d=0.00 Moncayo",
+  "p18": [],
+  "sites": {}
+ },
+ "torrecerredo": {
+  "qid": "Q1520376",
+  "how": "osm d=0.00 Torre Cerredo La Torre Cerréu Torre Cerr",
+  "p18": [],
+  "sites": {}
+ },
+ "picu-urriellu": {
+  "qid": "Q2636482",
+  "how": "osm d=0.00 Picu Urriellu Picu Urriellu Pico Urriell",
+  "p18": [],
+  "sites": {}
+ },
+ "pena-santa-de-castilla": {
+  "qid": "Q2645930",
+  "how": "osm d=0.00 Peña Santa",
+  "p18": [],
+  "sites": {}
+ },
+ "pena-vieja": {
+  "qid": "Q8538492",
+  "how": "osm d=0.00 Peña Vieja",
+  "p18": [
+   "PeñaVieja.jpg"
+  ],
+  "sites": {
+   "cawiki": "Peña Vieja",
+   "eswiki": "Peña Vieja",
+   "euwiki": "Peña Vieja",
+   "frwiki": "Peña Vieja",
+   "glwiki": "Peña Vieja"
+  }
+ },
+ "pena-prieta": {
+  "qid": "Q5657857",
+  "how": "osm d=0.00 Peña Prieta",
+  "p18": [
+   "Peña Prieta y Pico Infierno.jpg"
+  ],
+  "sites": {
+   "cawiki": "Peña Prieta",
+   "eswiki": "Peña Prieta",
+   "euwiki": "Peña Prieta"
+  }
+ },
+ "curavacas": {
+  "qid": "Q5794887",
+  "how": "search",
+  "p18": [
+   "Curavacas.JPG"
+  ],
+  "sites": {
+   "enwiki": "Curavacas",
+   "eswiki": "Curavacas",
+   "euwiki": "Curavacas"
+  }
+ },
+ "espiguete": {
+  "qid": "Q115503365",
+  "how": "search",
+  "p18": [],
+  "sites": {}
+ },
+ "pena-ubina": {
+  "qid": "Q3330247",
+  "how": "osm d=0.00 Peña Ubiña Penubina La Grande Peña Ubiña",
+  "p18": [
+   "Peña Ubiña 1.png"
+  ],
+  "sites": {
+   "eswiki": "Peña Ubiña",
+   "euwiki": "Peña Ubiña",
+   "glwiki": "Peña Ubiña"
+  }
+ },
+ "aitxuri": {
+  "qid": "Q411031",
+  "how": "osm d=0.00 Aitxuri",
+  "p18": [
+   "AITXURI 2020-05-30t131058756109-aitxuri-aitzabal-mikel-larreategi large.jpg"
+  ],
+  "sites": {
+   "eswiki": "Aitxuri",
+   "euwiki": "Aitxuri",
+   "frwiki": "Aitxuri"
+  }
+ },
+ "gorbea": {
+  "qid": "Q557374",
+  "how": "osm d=0.00 Gorbeiako gurutzea Cruz de Gorbeia Gorbe",
+  "p18": [
+   "Monte Gorbea.JPG"
+  ],
+  "sites": {
+   "cawiki": "Gorbeia",
+   "enwiki": "Gorbea",
+   "eswiki": "Monte Gorbea",
+   "euwiki": "Gorbeia",
+   "frwiki": "Gorbeia",
+   "glwiki": "Gorbeia"
+  }
+ },
+ "teleno": {
+  "qid": "Q3326787",
+  "how": "osm d=0.00 Teleno Telenu Teleno",
+  "p18": [
+   "Teleno desde Astorga.jpg"
+  ],
+  "sites": {
+   "cawiki": "Teleno",
+   "eswiki": "Teleno",
+   "euwiki": "Teleno",
+   "glwiki": "Monte Teleno"
+  }
+ },
+ "penalara": {
+  "qid": "Q1478880",
+  "how": "osm d=0.00 Peñalara Peñalara Пеньялара",
+  "p18": [],
+  "sites": {}
+ },
+ "almanzor": {
+  "qid": "Q203353",
+  "how": "osm d=0.00 Pico Almanzor",
+  "p18": [],
+  "sites": {}
+ },
+ "pico-de-urbion": {
+  "qid": "Q5793178",
+  "how": "search",
+  "p18": [
+   "Rio urbion.jpg"
+  ],
+  "sites": {
+   "eswiki": "Urbión",
+   "frwiki": "Pic d'Urbión"
+  }
+ },
+ "penyagolosa": {
+  "qid": "Q3571460",
+  "how": "osm d=0.00 Penyagolosa Penyagolosa Peñagolosa",
+  "p18": [
+   "La otra cara del Peñagolosa.jpg"
+  ],
+  "sites": {
+   "cawiki": "Cim de Penyagolosa",
+   "enwiki": "Penyagolosa",
+   "eswiki": "Peñagolosa",
+   "frwiki": "Penyagolosa"
+  }
+ },
+ "aitana": {
+  "qid": "Q115498879",
+  "how": "osm d=0.00 Aitana Aitana",
+  "p18": [],
+  "sites": {}
+ },
+ "la-sagra": {
+  "qid": "Q8538308",
+  "how": "osm d=0.00 La Sagra",
+  "p18": [
+   "La Sagra.jpg"
+  ],
+  "sites": {
+   "eswiki": "Sierra de La Sagra"
+  }
+ },
+ "mulhacen": {
+  "qid": "Q209528",
+  "how": "osm d=0.00 Pico de Mulhacén",
+  "p18": [],
+  "sites": {}
+ },
+ "veleta": {
+  "qid": "Q1420262",
+  "how": "osm d=0.00 Pico del Veleta",
+  "p18": [],
+  "sites": {}
+ },
+ "alcazaba": {
+  "qid": "Q2096768",
+  "how": "osm d=0.00 La Alcazaba",
+  "p18": [],
+  "sites": {}
+ },
+ "teide": {
+  "qid": "Q38954",
+  "how": "osm d=0.00 Teide",
+  "p18": [
+   "Teide von Nordosten (Zuschnitt 2).jpg"
+  ],
+  "sites": {
+   "cawiki": "Teide",
+   "enwiki": "Teide",
+   "eswiki": "Teide",
+   "euwiki": "Teide",
+   "frwiki": "Teide",
+   "glwiki": "Teide"
+  }
+ },
+ "comapedrosa": {
+  "qid": "Q62467",
+  "how": "osm d=0.00 Pic de Comapedrosa Pic de Comapedrosa Κό",
+  "p18": [
+   "Comapedrosa01.jpg"
+  ],
+  "sites": {
+   "cawiki": "Comapedrosa",
+   "enwiki": "Coma Pedrosa",
+   "eswiki": "Comapedrosa",
+   "euwiki": "Coma Pedrosa",
+   "frwiki": "Pic de Coma Pedrosa",
+   "glwiki": "Coma Pedrosa"
+  }
+ },
+ "pic-de-l-estanyo": {
+  "qid": "Q4563375",
+  "how": "osm d=0.00 Pic de l'Estanyó",
+  "p18": [
+   "Estanyo 01.jpg"
+  ],
+  "sites": {
+   "cawiki": "Pic de l'Estanyó",
+   "frwiki": "Pic de l'Estanyó"
+  }
+ },
+ "pic-de-medecourbe": {
+  "qid": "Q948850",
+  "how": "osm d=0.00 Pic de Medacorba / Pic de Médécourbe Pic",
+  "p18": [
+   "Col de Bareytes et crete de Médécourbe.JPG"
+  ],
+  "sites": {
+   "cawiki": "Pic de Medacorba",
+   "enwiki": "Pic de Médécourbe",
+   "eswiki": "Pico de Medacorba",
+   "euwiki": "Medacorba",
+   "frwiki": "Pic de Médécourbe"
+  }
+ },
+ "pic-de-tristaina": {
+  "qid": "Q3382394",
+  "how": "osm d=0.00 Pic de Tristagne / Pic de Tristaina Pic ",
+  "p18": [
+   "Estany de Més Amunt - 10.jpg"
+  ],
+  "sites": {
+   "cawiki": "Pic de Tristaina",
+   "frwiki": "Pic de Tristagne"
+  }
+ },
+ "pic-de-casamanya": {
+  "qid": "Q3030915",
+  "how": "search",
+  "p18": [
+   "Casamanya 01.jpg"
+  ],
+  "sites": {
+   "cawiki": "Casamanya",
+   "eswiki": "Casamanya",
+   "frwiki": "Pic de Casamanya"
+  }
+ },
+ "pic-negre-d-envalira": {
+  "qid": "Q15918235",
+  "how": "osm d=0.00 Pic Negre d'Envalira",
+  "p18": [],
+  "sites": {}
+ },
+ "vignemale": {
+  "qid": "Q1348903",
+  "how": "osm d=0.00 Vignemale Punta de Camachibosa / Viñamal",
+  "p18": [],
+  "sites": {}
+ },
+ "neouvielle": {
+  "qid": "Q3088745",
+  "how": "osm d=0.00 Pic de Néouvielle Pic de Néouvielle",
+  "p18": [
+   "Pic du Néouvielle.JPG"
+  ],
+  "sites": {
+   "cawiki": "Pic de Nhèuvièlha",
+   "enwiki": "Pic de Néouvielle",
+   "euwiki": "Néouvielle Tontorra",
+   "frwiki": "Pic de Néouvielle"
+  }
+ },
+ "pic-du-midi-de-bigorre": {
+  "qid": "Q1139060",
+  "how": "osm d=0.00 Pic du Midi de Bigorre",
+  "p18": [],
+  "sites": {}
+ },
+ "pic-du-midi-d-ossau": {
+  "qid": "Q73077",
+  "how": "osm d=0.00 Pic du Midi d'Ossau Midi d'Ossau",
+  "p18": [
+   "Pic du midi ossau.jpg"
+  ],
+  "sites": {
+   "cawiki": "Pic de Mieidia d'Aussau",
+   "enwiki": "Pic du Midi d'Ossau",
+   "eswiki": "Pico de Midi d'Ossau",
+   "euwiki": "Midi d'Ossau",
+   "frwiki": "Pic du Midi d'Ossau"
+  }
+ },
+ "pic-carlit": {
+  "qid": "Q2476121",
+  "how": "osm d=0.00 Pic Carlit Pic Carlit",
+  "p18": [],
+  "sites": {}
+ },
+ "canigo": {
+  "qid": "Q6650",
+  "how": "search",
+  "p18": [
+   "Vinça, la retenue d'eau et le Canigou.jpg"
+  ],
+  "sites": {
+   "cawiki": "Canigó",
+   "enwiki": "Canigó",
+   "eswiki": "Canigó",
+   "euwiki": "Canigó",
+   "frwiki": "Pic du Canigou"
+  }
+ },
+ "roque-de-los-muchachos": {
+  "qid": "Q956785",
+  "how": "osm d=0.00 Roque de los Muchachos",
+  "p18": [
+   "Roque de los Muchachos view1.jpg"
+  ],
+  "sites": {
+   "cawiki": "Roque de los Muchachos",
+   "enwiki": "Roque de los Muchachos",
+   "eswiki": "Roque de los Muchachos",
+   "euwiki": "Roque de los Muchachos",
+   "frwiki": "Roque de los Muchachos",
+   "glwiki": "Roque de los Muchachos"
+  }
+ },
+ "monte-san-lorenzo": {
+  "qid": "Q3322098",
+  "how": "osm d=0.00 Monte San Lorenzo",
+  "p18": [
+   "San Lorenzo desde El hombre.jpg"
+  ],
+  "sites": {
+   "enwiki": "San Lorenzo mountain (Spain)",
+   "eswiki": "Monte San Lorenzo (España)",
+   "euwiki": "San Lorenzo (Errioxako mendia)",
+   "frwiki": "Mont San Lorenzo (Espagne)"
+  }
+ },
+ "pico-del-lobo": {
+  "qid": "Q6075132",
+  "how": "osm d=0.00 Pico del Lobo",
+  "p18": [
+   "Pico del Lobo.jpg"
+  ],
+  "sites": {
+   "eswiki": "Pico del Lobo",
+   "euwiki": "Pico del Lobo"
+  }
+ },
+ "magina": {
+  "qid": "Q3818022",
+  "how": "osm d=0.00 Mágina",
+  "p18": [
+   "Pico Almadén visto desde Arbuniel.jpg",
+   "JDCANO MAGINA.jpg"
+  ],
+  "sites": {
+   "cawiki": "Serra Màgina",
+   "enwiki": "Sierra Mágina",
+   "eswiki": "Sierra Mágina",
+   "euwiki": "Sierra Mágina"
+  }
+ },
+ "penarroya": {
+  "qid": "Q6075083",
+  "how": "osm d=0.00 Peñarroya Пеньярроя",
+  "p18": [
+   "2022-03-06 Cim i mirador de Peñarroya 07.jpg"
+  ],
+  "sites": {
+   "cawiki": "Peñarroya (cim)",
+   "eswiki": "Pico de Peñarroya"
+  }
+ },
+ "maroma": {
+  "qid": "Q1540798",
+  "how": "osm d=0.00 Maroma",
+  "p18": [],
+  "sites": {}
+ },
+ "morron-de-la-agujereada": {
+  "qid": "Q59932617",
+  "how": "osm d=0.00 Morrón de la Agujereada",
+  "p18": [
+   "Morro de la Agujereada 2019.jpg"
+  ],
+  "sites": {
+   "enwiki": "Morro de la Agujereada",
+   "eswiki": "Morro de la Agujerada"
+  }
+ },
+ "caimodorro": {
+  "qid": "Q8254911",
+  "how": "osm d=0.00 Caimodorro",
+  "p18": [
+   "Pico Caimodorro-8.jpg"
+  ],
+  "sites": {
+   "eswiki": "Caimodorro"
+  }
+ },
+ "torrecilla": {
+  "qid": "Q6150741",
+  "how": "osm d=0.00 Torrecilla",
+  "p18": [
+   "Torrecilla.jpg"
+  ],
+  "sites": {
+   "enwiki": "La Torrecilla",
+   "eswiki": "Torrecilla (Sierra de las Nieves)"
+  }
+ },
+ "canchal-de-la-ceja": {
+  "qid": "Q5747046",
+  "how": "osm d=0.00 Canchal de la Ceja",
+  "p18": [
+   "CaraNCanchaldelaCeja110709.jpg"
+  ],
+  "sites": {
+   "cawiki": "Canchal de la Ceja",
+   "enwiki": "Canchal de la Ceja",
+   "eswiki": "Canchal de la Ceja"
+  }
+ },
+ "cerro-poyo": {
+  "qid": "Q108118461",
+  "how": "osm d=0.00 Cerro Poyo",
+  "p18": [],
+  "sites": {}
+ },
+ "javalambre": {
+  "qid": "Q3500432",
+  "how": "osm d=0.00 Javalambre",
+  "p18": [
+   "Pina.JPG"
+  ],
+  "sites": {
+   "cawiki": "Javalambre",
+   "enwiki": "Sierra de Javalambre",
+   "eswiki": "Sierra de Javalambre",
+   "euwiki": "Javalambre"
+  }
+ },
+ "almenara": {
+  "qid": "Q23988862",
+  "how": "osm d=0.00 Almenara",
+  "p18": [],
+  "sites": {}
+ },
+ "pic-de-mauberme": {
+  "qid": "Q11953291",
+  "how": "osm d=0.00 Pic de Maubermé / Tuc de Maubèrme Tuc de",
+  "p18": [],
+  "sites": {}
+ },
+ "tozal-de-guara": {
+  "qid": "Q6075076",
+  "how": "osm d=0.00 Tozal de Guara Tozal de Guara Tozal de G",
+  "p18": [
+   "Tozal de Guara desde Nocito (2077m) - Adrian Sediles Embi.jpg"
+  ],
+  "sites": {
+   "eswiki": "Pico de Guara",
+   "euwiki": "Tozal de Guara",
+   "frwiki": "Pic de Guara"
+  }
+ },
+ "pico-catoute": {
+  "qid": "Q130220832",
+  "how": "osm d=0.00 Pico Catoute",
+  "p18": [],
+  "sites": {}
+ },
+ "cuina": {
+  "qid": "Q6074982",
+  "how": "osm d=0.00 Cuíña Cuíña",
+  "p18": [
+   "Pico Cuiña.jpg"
+  ],
+  "sites": {
+   "cawiki": "Cuiña",
+   "eswiki": "Pico Cuiña",
+   "glwiki": "Pico Cuíña"
+  }
+ },
+ "castro-valnera": {
+  "qid": "Q2748808",
+  "how": "osm d=0.00 Castro Valnera",
+  "p18": [
+   "Castro Valnera desde el Bernacho.jpg",
+   "Castro Valnera Cantabria.jpg"
+  ],
+  "sites": {
+   "enwiki": "Castro Valnera",
+   "eswiki": "Castro Valnera",
+   "euwiki": "Castro Valnera",
+   "frwiki": "Castro Valnera"
+  }
+ },
+ "villuercas": {
+  "qid": "Q6075060",
+  "how": "osm d=0.00 Villuercas",
+  "p18": [
+   "Navezuelas desde la villuerca.JPG"
+  ],
+  "sites": {
+   "enwiki": "La Villuerca",
+   "eswiki": "Pico Villuercas",
+   "euwiki": "La Villuerca"
+  }
+ },
+ "serrota": {
+  "qid": "Q115509856",
+  "how": "osm d=0.00 Serrota",
+  "p18": [],
+  "sites": {}
+ },
+ "la-hastiala": {
+  "qid": "Q83540566",
+  "how": "osm d=0.00 La Hastiala",
+  "p18": [],
+  "sites": {}
+ },
+ "mont-roig": {
+  "qid": "Q5120047",
+  "how": "osm d=0.00 Mont-roig Mont-roig Mont Rouch d’Espagne",
+  "p18": [
+   "MONT-ROIG - 23-8-86 - IB-500.JPG",
+   "Mont Rouch (Ariège).jpg"
+  ],
+  "sites": {
+   "cawiki": "Mont-roig (Alt Àneu)",
+   "enwiki": "Cim del Mont-roig",
+   "frwiki": "Mont Rouch"
+  }
+ },
+ "malpaso": {
+  "qid": "Q6075080",
+  "how": "osm d=0.00 Malpaso",
+  "p18": [
+   "Malpaso el hierro.jpg"
+  ],
+  "sites": {
+   "enwiki": "Pico de Malpaso",
+   "eswiki": "Pico de Malpaso",
+   "frwiki": "Pic de Malpaso",
+   "glwiki": "Pico de Malpaso"
+  }
+ },
+ "calar-alto": {
+  "qid": "Q3650066",
+  "how": "osm d=0.00 Calar Alto",
+  "p18": [
+   "ObservatorioDelCalarAlto.JPG"
+  ],
+  "sites": {
+   "enwiki": "Calar Alto",
+   "eswiki": "Calar Alto",
+   "frwiki": "Calar Alto"
+  }
+ },
+ "cabeza-de-manzaneda": {
+  "qid": "Q12255583",
+  "how": "osm d=0.00 Cabeza de Manzaneda",
+  "p18": [],
+  "sites": {}
+ },
+ "caro": {
+  "qid": "Q599722",
+  "how": "osm d=0.00 Caro Caro",
+  "p18": [
+   "Mont Caro (enhanced).jpg"
+  ],
+  "sites": {
+   "cawiki": "Caro",
+   "enwiki": "Mont Caro",
+   "eswiki": "Monte Caro",
+   "euwiki": "Mont Caro",
+   "frwiki": "Mont Caro"
+  }
+ },
+ "pena-trevinca": {
+  "qid": "Q3328243",
+  "how": "osm d=0.00 Pena Trevinca Pena Trevinca Pena Trevinc",
+  "p18": [
+   "Peña Trevinca.jpg"
+  ],
+  "sites": {
+   "cawiki": "Peña Trevinca",
+   "enwiki": "Trevinca",
+   "eswiki": "Peña Trevinca",
+   "euwiki": "Pena Trevinca",
+   "frwiki": "Peña Trevinca",
+   "glwiki": "Pena Trevinca"
+  }
+ },
+ "pena-de-la-cruz": {
+  "qid": "Q113366120",
+  "how": "osm d=0.00 Peña de la Cruz",
+  "p18": [],
+  "sites": {}
+ },
+ "chorrancos": {
+  "qid": "Q115501819",
+  "how": "osm d=0.00 Chorrancos",
+  "p18": [],
+  "sites": {}
+ },
+ "obispo": {
+  "qid": "Q115507095",
+  "how": "osm d=0.00 Obispo",
+  "p18": [],
+  "sites": {}
+ },
+ "buey": {
+  "qid": "Q115499987",
+  "how": "osm d=0.00 Buey",
+  "p18": [],
+  "sites": {}
+ },
+ "alto-de-garajonay": {
+  "qid": "Q27102537",
+  "how": "osm d=0.00 Alto de Garajonay",
+  "p18": [
+   "Cima garajonay 19-07-2006.JPG"
+  ],
+  "sites": {
+   "cawiki": "Alt de Garajonay",
+   "enwiki": "Garajonay",
+   "eswiki": "Alto de Garajonay",
+   "frwiki": "Alto de Garajonay"
+  }
+ },
+ "el-torreon": {
+  "qid": "Q18984030",
+  "how": "osm d=0.00 El Torreón",
+  "p18": [],
+  "sites": {}
+ },
+ "morron-de-la-lagunilla": {
+  "qid": "Q6024445",
+  "how": "osm d=0.00 Morrón de la Lagunilla",
+  "p18": [
+   "Morrones.jpg"
+  ],
+  "sites": {
+   "eswiki": "Morrón de la Lagunilla"
+  }
+ },
+ "cuerna": {
+  "qid": "Q115502535",
+  "how": "osm d=0.00 Cuerna",
+  "p18": [],
+  "sites": {}
+ },
+ "reajo-alto": {
+  "qid": "Q6101663",
+  "how": "osm d=0.00 Reajo Alto",
+  "p18": [
+   "Reajo Alto.jpg"
+  ],
+  "sites": {
+   "eswiki": "Reajo Alto"
+  }
+ },
+ "el-cabezo": {
+  "qid": "Q55288",
+  "how": "osm d=0.00 El Cabezo",
+  "p18": [
+   "(Province of Ávila) IberianPeninsulaNASA (cropped).jpg"
+  ],
+  "sites": {
+   "cawiki": "Província d'Àvila",
+   "enwiki": "Province of Ávila",
+   "eswiki": "Provincia de Ávila",
+   "euwiki": "Ávilako probintzia",
+   "frwiki": "Province d'Ávila",
+   "glwiki": "Provincia de Ávila"
+  }
+ },
+ "el-cuchillon": {
+  "qid": "Q5406439",
+  "how": "osm d=0.00 El Cuchillón",
+  "p18": [
+   "P1010686cuchillon1.JPG"
+  ],
+  "sites": {
+   "eswiki": "Cuchillón"
+  }
+ },
+ "chullo": {
+  "qid": "Q5768477",
+  "how": "osm d=0.00 Chullo",
+  "p18": [
+   "Chullo-v2.jpg"
+  ],
+  "sites": {
+   "cawiki": "Pic Chullo",
+   "eswiki": "Chullo (pico)"
+  }
+ },
+ "mont-valier": {
+  "qid": "Q2420742",
+  "how": "osm d=0.00 Mont Valier",
+  "p18": [],
+  "sites": {}
+ },
+ "humion": {
+  "qid": "Q5495088",
+  "how": "osm d=0.00 Humión",
+  "p18": [
+   "Humion-obarenes-burgos.jpg"
+  ],
+  "sites": {
+   "eswiki": "Pico Humión",
+   "euwiki": "Humión gaina"
+  }
+ },
+ "larrasa": {
+  "qid": "Q12261920",
+  "how": "osm d=0.00 Larrasa",
+  "p18": [],
+  "sites": {}
+ },
+ "formigueiros": {
+  "qid": "Q50382117",
+  "how": "osm d=0.00 Formigueiros",
+  "p18": [
+   "Ancares – Courel Pico Formigueiros.jpg"
+  ],
+  "sites": {}
+ },
+ "arbizon": {
+  "qid": "Q2859683",
+  "how": "osm d=0.00 Arbizon",
+  "p18": [
+   "Arbizon viewed from the north-east.jpeg"
+  ],
+  "sites": {
+   "euwiki": "Arbizon",
+   "frwiki": "Arbizon"
+  }
+ },
+ "cerro-de-la-escusa": {
+  "qid": "Q56569383",
+  "how": "osm d=0.00 Cerro de la Escusa",
+  "p18": [
+   "(Embalse de El Burguillo) P1090055-24x15 (41693773605).jpg"
+  ],
+  "sites": {}
+ },
+ "pena-del-altar": {
+  "qid": "Q24021342",
+  "how": "osm d=0.00 Peña del Altar",
+  "p18": [],
+  "sites": {}
+ },
+ "la-tinosa": {
+  "qid": "Q24939924",
+  "how": "osm d=0.00 La Tiñosa",
+  "p18": [],
+  "sites": {}
+ },
+ "punta-de-gira-valencia": {
+  "qid": "Q23986164",
+  "how": "osm d=0.00 Punta de Gira Valencia",
+  "p18": [],
+  "sites": {}
+ },
+ "sierra-de-la-pila": {
+  "qid": "Q23982749",
+  "how": "osm d=0.00 Sierra de la Pila",
+  "p18": [],
+  "sites": {}
+ },
+ "muela-monchen": {
+  "qid": "Q115506827",
+  "how": "osm d=0.00 Muela Monchén",
+  "p18": [],
+  "sites": {}
+ },
+ "san-millan": {
+  "qid": "Q48781639",
+  "how": "osm d=0.00 San Millán",
+  "p18": [
+   "Torruco-San Millan en verano desde Guariste (Barbadillo de Herreros.JPG"
+  ],
+  "sites": {
+   "cawiki": "Pic San Millán",
+   "enwiki": "Pico San Millán",
+   "eswiki": "Pico San Millán",
+   "euwiki": "San Millán mendia",
+   "frwiki": "Pic San Millán"
+  }
+ },
+ "tossal-de-la-baltasana": {
+  "qid": "Q7827873",
+  "how": "osm d=0.00 Tossal de la Baltasana Tossal de la Balt",
+  "p18": [
+   "Cim del Tossal de la Baltasana o de la Torre.JPG"
+  ],
+  "sites": {
+   "cawiki": "Tossal de la Baltasana",
+   "enwiki": "Tossal de la Baltasana"
+  }
+ }
+}
