@@ -35,7 +35,9 @@ def which(lat, lon):
 out = []
 for (la, lo), rs in cells.items():
     rs.sort(key=lambda r: (-r[5], -r[2]))
-    keep = rs[:PER_CELL * (3 if which(la + 0.5, lo + 0.5) != "gl" else 1)]   # en España y Canarias, más densidad
+    # en España, Andorra y los mapas de la Península y Canarias van todas; en el resto del mundo, las más conocidas
+    keep = [r for r in rs if r[6] in ("ES", "AD") or which(r[3], r[4]) != "gl"]
+    keep += [r for r in rs[:PER_CELL] if r not in keep]
     # en zonas de montaña, además, la más alta de la celda aunque sea menos conocida
     hi = max(rs, key=lambda r: r[2])
     if hi not in keep: keep.append(hi)

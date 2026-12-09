@@ -244,6 +244,39 @@ input[type=range]{flex:1;accent-color:var(--gold);min-width:0}
 @keyframes spin{to{transform:rotate(360deg)}}
 .toast{position:fixed;left:50%;bottom:calc(var(--sheet-peek) + 18px);transform:translateX(-50%);z-index:35;background:var(--glass-2);border:1px solid var(--edge-2);border-radius:20px;padding:8px 14px;font-size:13px;backdrop-filter:blur(10px);pointer-events:none;opacity:0;transition:opacity .3s}
 .toast.on{opacity:1}
+.addrt{display:grid;grid-template-columns:24px 1fr auto;align-items:center;gap:10px;width:100%;margin:4px 0 8px;padding:10px 12px;border-radius:12px;border:1px dashed rgba(255,179,171,.45);background:rgba(226,56,47,.08);color:var(--fg);text-align:left;cursor:pointer}
+.addrt svg{width:24px;height:24px}
+.addrt b{display:block;font-family:var(--f-display);font-weight:700;font-size:16px;letter-spacing:.03em}
+.addrt small{display:block;font-size:11.5px;color:var(--muted);margin-top:1px}
+.addrt i{font-style:normal;font-size:22px;color:#ffb3ab}
+.rtd{position:fixed;inset:0;z-index:60;background:rgba(3,6,10,.6);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);display:flex;align-items:flex-end;justify-content:center}
+.rtbox{width:min(560px,100%);max-height:92vh;overflow:auto;background:var(--ink);border:1px solid var(--edge-2);border-radius:18px 18px 0 0;padding:14px 16px calc(16px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:10px}
+.rthead{display:flex;justify-content:space-between;align-items:center}
+.rthead h3{margin:0;font-family:var(--f-display);font-weight:800;font-size:24px;letter-spacing:.03em}
+.rtx{width:34px;height:34px;border-radius:50%;border:1px solid var(--edge-2);background:var(--glass);color:var(--fg);cursor:pointer}
+.rtlead{margin:0;font-size:13px;line-height:1.45;color:var(--muted)} .rtlead b{color:var(--fg);font-weight:600}
+.rtl{display:flex;flex-direction:column;gap:5px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.rtl input,.rtrow input{font:inherit;font-size:16px;letter-spacing:0;text-transform:none;color:var(--fg);background:rgba(255,255,255,.06);border:1px solid var(--edge-2);border-radius:10px;padding:9px 10px;min-width:0;color-scheme:dark}
+.rtrow{display:flex;gap:6px} .rtrow input{flex:1}
+.rtrow button{border:1px solid var(--edge-2);background:var(--glass);color:var(--fg);border-radius:10px;padding:0 12px;font-size:14px;cursor:pointer;letter-spacing:0;text-transform:none}
+.rtfile{position:relative;display:block;border:1px dashed var(--edge-2);border-radius:10px;padding:12px;text-align:center;font-size:14px;color:var(--fg);cursor:pointer}
+.rtfile input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.rtfile.ok{border-style:solid;border-color:rgba(242,194,48,.6);color:var(--gold-2)}
+.rtstats{font-family:var(--f-mono);font-size:12.5px;color:#c6d3de}
+.rtpeaks{display:flex;flex-direction:column;gap:6px}
+.rtpeaks label{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:10px;border:1px solid var(--edge);background:rgba(255,255,255,.03);cursor:pointer}
+.rtpeaks input{width:18px;height:18px;accent-color:var(--blaze)}
+.rtpeaks b{font-family:var(--f-display);font-weight:700;font-size:17px} .rtpeaks small{margin-left:auto;font-family:var(--f-mono);font-size:11.5px;color:var(--muted)}
+.rtpeaks .none{font-size:13px;color:var(--muted);padding:4px 2px}
+.rtsug{display:flex;flex-wrap:wrap;gap:6px}
+.rtsug button{border:1px solid var(--edge-2);background:var(--glass);color:var(--fg);border-radius:16px;padding:6px 10px;font-size:13px;cursor:pointer}
+.rtsave{margin-top:4px;border:0;border-radius:12px;padding:13px;font-family:var(--f-display);font-weight:700;font-size:17px;letter-spacing:.06em;text-transform:uppercase;background:var(--blaze);color:#fff;cursor:pointer}
+.rtsave:disabled{opacity:.4;cursor:default}
+.route{position:relative}
+.rted{right:38px!important}
+.rtpn{flex:1;min-width:0;background:transparent;border:0;border-bottom:1px dashed var(--edge-2);color:inherit;font:inherit;font-weight:700;padding:2px 0}
+.route.flash{outline:2px solid var(--accent,#e8402f);outline-offset:2px;transition:outline-color .4s}
+.rtdel{position:absolute;right:6px;top:6px;width:26px;height:26px;border-radius:50%;border:1px solid var(--edge-2);background:var(--glass-2);color:var(--muted);font-size:12px;cursor:pointer}
 @media (max-width:420px){ .wsw button{padding:6px 8px;font-size:12px} .brand small{display:none} }
 @media (min-width:900px){ .sheet{left:max(16px,env(safe-area-inset-left,0px));right:auto;margin:0;width:430px;top:calc(env(safe-area-inset-top,0px) + 74px);height:auto;border-radius:22px;border-bottom:1px solid var(--edge);transform:none!important;bottom:16px} .sheet .grab{display:none} .toast{bottom:28px} }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
@@ -279,6 +312,7 @@ input[type=range]{flex:1;accent-color:var(--gold);min-width:0}
   </div>
   <div class="sheet-body" id="sbody">
     <div id="v-mine">
+      <button class="addrt" id="addrt" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19c3-1 3-6 7-6s4 3 6 2 2-5 3-7" fill="none" stroke="#ffb3ab" stroke-width="2" stroke-linecap="round"/><circle cx="4" cy="19" r="2" fill="#ffb3ab"/><circle cx="20" cy="8" r="2" fill="#ffb3ab"/></svg><span><b>Añadir ruta de Wikiloc</b><small>Enlace o GPX · marca solas las cimas que pisaste</small></span><i>＋</i></button>
       <div class="hint"><h2>De más a menos altitud</h2><button id="mine-map2">Ver en el mapa →</button></div>
       <ol class="ladder" id="ladder"></ol>
     </div>
@@ -349,6 +383,25 @@ input[type=range]{flex:1;accent-color:var(--gold);min-width:0}
 
 <div class="loader" id="loader" hidden><i></i><span id="loadtxt">Cargando…</span></div>
 <div class="toast" id="toast"></div>
+<div class="rtd" id="rtd" hidden>
+  <div class="rtbox" role="dialog" aria-modal="true" aria-labelledby="rth">
+    <div class="rthead"><h3 id="rth">Añadir ruta</h3><button class="rtx" id="rtclose" type="button" aria-label="Cerrar">✕</button></div>
+    <p class="rtlead">Pega el enlace de la ruta (en Wikiloc: <b>Compartir → Copiar enlace</b>). Si además cargas su <b>GPX</b>, la app detecta sola las cimas que pisaste, los km, el desnivel y la fecha.</p>
+    <label class="rtl">Enlace de Wikiloc
+      <span class="rtrow"><input id="rtu" type="url" inputmode="url" placeholder="https://es.wikiloc.com/rutas-…" autocomplete="off"><button id="rtpaste" type="button">Pegar</button></span></label>
+    <label class="rtfile"><input id="rtg" type="file"><span id="rtgl">Cargar GPX de la ruta (opcional)</span></label>
+    <div id="rtres" hidden>
+      <label class="rtl">Nombre<input id="rtt" type="text" maxlength="120"></label>
+      <label class="rtl">Fecha<input id="rtdate" type="date"></label>
+      <div class="rtstats" id="rtstats"></div>
+      <div class="rtl">Cimas de esta ruta</div>
+      <div class="rtpeaks" id="rtpeaks"></div>
+      <label class="rtl">¿Falta alguna? Búscala<input id="rtq" type="search" placeholder="Nombre de la cima…" autocomplete="off"></label>
+      <div class="rtsug" id="rtsug"></div>
+    </div>
+    <button class="rtsave" id="rtsave" type="button" disabled>Guardar ruta</button>
+  </div>
+</div>
 <div id="fade"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
@@ -371,6 +424,7 @@ const DN = (()=>{ try { return new Intl.DisplayNames(['es'], {type:'region'}); }
 const ccName = c => CCN[c] || (c && DN ? (DN.of(c) || c) : (c || ''));
 (window.LITE || []).forEach(([q, name, ele, lat, lon, cc, w])=>{
   PK.push({id:'q'+q, name, ele, lat, lon, cc:cc||'', range:'', sub:'', w, done:false, win: ele>6000 ? 18 : ele>4000 ? 14 : ele>2500 ? 12 : 10, lite:1}); });
+try { (JSON.parse(localStorage.getItem('cimas-picos')) || []).forEach(p=>{ if (!PK.some(q=>q.id===p.id)) PK.push(p); }); } catch(e){}
 const profOf = p => p.prof || Array.from({length:48}, (_,i)=>{ const x = Math.abs(i/47*2-1); return p.ele*(0.55 + 0.45*Math.pow(1-x, 1.6)); });
 const RANK =new Map([...PK].sort((a,b)=>b.ele-a.ele).map((p,i)=>[p.id,i+1]));
 const RANKCC = new Map(); { const by={}; [...PK].sort((a,b)=>b.ele-a.ele).forEach(p=>{ by[p.cc]=(by[p.cc]||0)+1; RANKCC.set(p.id, by[p.cc]); }); }
@@ -381,7 +435,24 @@ let over = store.get('cimas-done-v2', {});
 let diary = store.get('cimas-diario', {});
 const isDone = p => (p.id in over) ? over[p.id] : p.done;
 // rutas de Wikiloc (perfil pibot7) enlazadas a cada cima
-const WK = window.WK || [], WKP = new Map(); WK.forEach(t=>t.peaks.forEach(id=>WKP.set(id, t)));
+const WK = window.WK || [], WKP = new Map(), WK0 = WK.slice();
+// rutas que añades tú desde la app (enlace o GPX): se guardan en este dispositivo
+let userRoutes = store.get('cimas-rutas', []);
+let FOTOS = store.get('cimas-fotos', {});   // foto de Wikimedia de las cimas sin foto propia (id -> {src,u,a,l} o 0)
+{ const R = Math.PI/180, dk = (a,b)=>6371*Math.hypot((b.lon-a.lon)*R*Math.cos(a.lat*R), (b.lat-a.lat)*R); let ch = false;
+  PK.filter(m=>m.mine).forEach(m=>{ let best = null, bd = 1e9;
+    for (const p of PK){ if (p.mine || Math.abs(p.lat-m.lat) > 0.02 || Math.abs(p.lon-m.lon) > 0.03) continue; const d = dk(m, p); if (d < bd){ bd = d; best = p; } }
+    if (!best || bd > 1.2 || Math.abs(best.ele - m.ele) > 150) return;
+    if (m.id in over){ if (over[m.id]) over[best.id] = true; delete over[m.id]; }
+    if (diary[m.id]){ diary[best.id] = Object.assign({}, diary[m.id], diary[best.id] || {}); delete diary[m.id]; }
+    userRoutes.forEach(t=>{ t.peaks = [...new Set(t.peaks.map(id=>id===m.id ? best.id : id))]; });
+    PK.splice(PK.indexOf(m), 1); ch = true; });
+  if (ch){ store.set('cimas-done-v2', over); store.set('cimas-diario', diary); store.set('cimas-rutas', userRoutes);
+    store.set('cimas-picos', PK.filter(p=>p.mine).map(({id,name,ele,lat,lon,cc,range,sub,w,done,win,lite,mine})=>({id,name,ele,lat,lon,cc,range,sub,w,done,win,lite,mine}))); } }
+userRoutes.forEach(r=>{ const i = WK.findIndex(t=>t.id===r.id); if (i >= 0) WK[i] = r; else WK.push(r); });
+function indexWK(){ WKP.clear(); [...WK].sort((a,b)=>(a.d||'').localeCompare(b.d||'')).forEach(t=>t.peaks.forEach(id=>WKP.set(id, t))); }   // manda la ruta más reciente
+indexWK();
+const wkStats = (w, withDate) => [withDate && w.d ? fmtDate(w.d) : '', w.km ? kmf(w.km)+' km' : '', w.up ? '+'+fmt(w.up)+' m' : '', w.mov || ''].filter(Boolean).join(' · ');
 const fmtDate = (d, long) => d ? new Date(d+'T12:00').toLocaleDateString('es-ES', long ? {day:'numeric',month:'long',year:'numeric'} : {day:'numeric',month:'short',year:'numeric'}) : '';
 const kmf = k => k.toLocaleString('es-ES', {maximumFractionDigits:1});
 const ascDate = p => (diary[p.id] && diary[p.id].d) || (WKP.get(p.id) || {}).d || '';
@@ -407,6 +478,7 @@ async function loadPack(url){
   return {hdr, h, tex};
 }
 function thumbStyle(p){
+  const f = FOTOS[p.id]; if (p.lite && f && f.src) return `background-image:url(${f.src});background-size:cover;background-position:center;background-color:#24384a`;
   if (p.lite){   // miniatura: la tesela de foto aérea donde está la cima
     const z = 13, Z = 1<<z, x = Math.floor((p.lon+180)/360*Z), s = Math.sin(p.lat*Math.PI/180), y = Math.floor((0.5 - Math.log((1+s)/(1-s))/(4*Math.PI))*Z);
     return `background-image:url(https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${y}/${x});background-size:cover;background-position:center;background-color:#24384a`; }
@@ -1180,15 +1252,16 @@ function fillDetailUI(p){
   $('#dcoord').textContent = `${p.lat.toFixed(3)}, ${p.lon.toFixed(3)}`;
   $('#earth').href = `https://earth.google.com/web/@${p.lat},${p.lon},${p.ele}a,${Math.round(p.win*450)}d,35y,0h,65t,0r`;
   if (p.ph){ $('#dphoto').hidden = false; $('#dphoto').href = p.ph.u; $('#dpt').setAttribute('style', thumbStyle(p)); $('#dpc').innerHTML = `<b>Foto</b> · ${esc(p.ph.a || 'Wikimedia Commons')}<br>${esc(p.ph.l || '')} · Wikimedia Commons`; }
-  else $('#dphoto').hidden = true;
+  else if (p.lite && FOTOS[p.id] && FOTOS[p.id].src){ const f = FOTOS[p.id]; $('#dphoto').hidden = false; $('#dphoto').href = f.u; $('#dpt').setAttribute('style', thumbStyle(p)); $('#dpc').innerHTML = `<b>Foto</b> · ${esc(f.a || 'Wikimedia Commons')}<br>${esc(f.l || '')} · Wikimedia Commons`; }
+  else { $('#dphoto').hidden = true; if (p.lite) peakPhoto(p); }
   const wk = WKP.get(p.id);
   if (wk){
     $('#dwk').hidden = false; $('#dwkt').textContent = 'Tu ruta · ' + wk.t;
-    $('#dwks').textContent = `${fmtDate(wk.d)} · ${kmf(wk.km)} km · +${fmt(wk.up)} m · ${wk.mov}`;
+    $('#dwks').textContent = wkStats(wk, true);
     $('#dwkc').textContent = wk.n ? `${wk.n} fotos ▾` : 'Ver ▾';
     $('#dwkstrip').hidden = true; $('#dwkh').setAttribute('aria-expanded','false');
     $('#dwkstrip').innerHTML = Array.from({length:wk.n}, (_,i)=>`<span style="background-image:url(wk/${wk.id}.jpg);background-size:${wk.n*100}% 100%;background-position:${wk.n>1 ? i/(wk.n-1)*100 : 0}% 0"></span>`).join('')
-      + `<a class="wkmore" href="${wk.u}" target="_blank" rel="noopener">Ver la ruta en Wikiloc ↗<small>${esc(wk.diff)} · máx. ${fmt(wk.mx)} m</small></a>`;
+      + (wk.u ? `<a class="wkmore" href="${esc(wk.u)}" target="_blank" rel="noopener">Ver la ruta en Wikiloc ↗<small>${[wk.diff ? esc(wk.diff) : '', wk.mx ? 'máx. '+fmt(wk.mx)+' m' : ''].filter(Boolean).join(' · ')}</small></a>` : '');
   } else $('#dwk').hidden = true;
   syncMark();
 }
@@ -1297,7 +1370,7 @@ function ladder(){
   m.forEach((p,i)=>{
     const li = document.createElement('li');
     li.innerHTML = `<button class="rung${i===0?' top':i<3?' podium'+(i+1):''}">${profSvg(p,'l'+i)}<span class="thumb" style="${thumbStyle(p)}"><i>${String(i+1).padStart(2,'0')}</i></span>
-      <span class="txt">${i===0?'<span class="crownbadge">♛ TU TECHO</span>':''}<span class="nm">${esc(p.name)}</span><span class="rg">${esc(p.range)}${p.sub?' · '+esc(p.sub):''}</span>${(()=>{ const wk = WKP.get(p.id), d = ascDate(p); return d ? `<span class="wkd">${fmtDate(d)}${wk?` · ${kmf(wk.km)} km`:''}</span>` : ''; })()}<span class="bar"><i style="width:${(p.ele/top*100).toFixed(1)}%"></i></span></span>
+      <span class="txt">${i===0?'<span class="crownbadge">♛ TU TECHO</span>':''}<span class="nm">${esc(p.name)}</span><span class="rg">${esc(p.range)}${p.sub?' · '+esc(p.sub):''}</span>${(()=>{ const wk = WKP.get(p.id), d = ascDate(p); return d ? `<span class="wkd">${fmtDate(d)}${wk && wk.km ?` · ${kmf(wk.km)} km`:''}</span>` : ''; })()}<span class="bar"><i style="width:${(p.ele/top*100).toFixed(1)}%"></i></span></span>
       <span class="alt">${fmt(p.ele)}<small>METROS</small></span></button>`;
     li.querySelector('button').onclick = ()=>goPeak(p);
     ol.appendChild(li);
@@ -1368,9 +1441,12 @@ function logros(){
   <div class="sec"><h2>Cuánto te falta</h2><div class="cmp">${refs.map(r=>{ const pc = Math.min(100, top/r.ele*100), ok = top>=r.ele;
     return `<div class="it${ok?' ok':''}"><b>${esc(r.name)} <small>${fmt(r.ele)} m</small></b><small>${ok?'superado':'faltan '+fmt(r.ele-top)+' m'}</small><span class="bar"><i style="width:${pc.toFixed(1)}%"></i></span></div>`; }).join('')}</div></div>
   <div class="sec"><h2>Diario de ascensiones</h2><p class="lead">Las fechas salen de tus rutas de Wikiloc. Puedes cambiarlas o añadir una nota desde la ficha de cada cima.</p>
-    <ol class="diary">${dated.map(({p,j,wk})=>`<li class="${j.d?'':'nodate'}" data-go="${p.id}"><div class="d">${j.d ? fmtDate(j.d, true) : 'Sin fecha'}</div><div class="n">${esc(p.name)} · ${fmt(p.ele)} m</div>${wk?`<div class="t">${kmf(wk.km)} km · +${fmt(wk.up)} m · ${esc(wk.mov)}</div>`:''}${j.n?`<div class="t">${esc(j.n)}</div>`:''}</li>`).join('')}</ol></div>
+    <ol class="diary">${dated.map(({p,j,wk})=>`<li class="${j.d?'':'nodate'}" data-go="${p.id}"><div class="d">${j.d ? fmtDate(j.d, true) : 'Sin fecha'}</div><div class="n">${esc(p.name)} · ${fmt(p.ele)} m</div>${wk && wkStats(wk) ? `<div class="t">${esc(wkStats(wk))}</div>` : ''}${j.n?`<div class="t">${esc(j.n)}</div>`:''}</li>`).join('')}</ol></div>
   ${WK.length ? `<div class="sec"><h2>Tus rutas en Wikiloc</h2><p class="lead">${WK.length} rutas · ${kmf(tot.km)} km · +${fmt(tot.up)} m de desnivel. <a href="https://es.wikiloc.com/wikiloc/user.do?id=15108201" target="_blank" rel="noopener" style="color:#ffb3ab">Tu perfil pibot7 ↗</a></p>
-    <div class="routes">${WK.map(t=>`<a class="route" href="${t.u}" target="_blank" rel="noopener"><span class="rt" ${t.n?`style="background-image:url(wk/${t.id}.jpg);background-size:${t.n*100}% 100%"`:''}></span><span class="ri"><b>${esc(t.t)}</b><small>${fmtDate(t.d)} · ${kmf(t.km)} km · +${fmt(t.up)} m · ${esc(t.diff)}</small>${t.peaks.length?`<em>${t.peaks.map(id=>esc((PK.find(p=>p.id===id)||{}).name||'')).join(' · ')}</em>`:''}</span></a>`).join('')}</div></div>` : ''}`;
+    <div class="routes">${[...WK].sort((a,b)=>(b.d||'').localeCompare(a.d||'')).map(t=>{ const tag = t.u ? 'a' : 'div';
+      return `<${tag} class="route" ${t.u ? `href="${esc(t.u)}" target="_blank" rel="noopener"` : ''}><span class="rt" ${t.n?`style="background-image:url(wk/${t.id}.jpg);background-size:${t.n*100}% 100%"`:(()=>{ const f = t.peaks.map(id=>FOTOS[id]).find(f=>f && f.src), im = f ? f.src : t.img; return im ? `style="background-image:url(${im});background-size:cover;background-position:center"` : ''; })()}></span><span class="ri"><b>${esc(t.t)}</b><small>${esc([wkStats(t, true), t.diff].filter(Boolean).join(' · '))}</small>${t.peaks.length?`<em>${t.peaks.map(id=>esc((PK.find(p=>p.id===id)||{}).name||'')).join(' · ')}</em>`:''}</span>${t.user ? `<button class="rtdel rted" data-ed="${esc(t.id)}" aria-label="Editar esta ruta">✎</button><button class="rtdel" data-del="${esc(t.id)}" aria-label="Quitar esta ruta">✕</button>` : ''}</${tag}>`; }).join('')}</div></div>` : ''}`;
+  $('#v-logros').querySelectorAll('[data-del]').forEach(b=>b.addEventListener('click', ev=>{ ev.preventDefault(); ev.stopPropagation(); removeRoute(b.dataset.del); }));
+  $('#v-logros').querySelectorAll('[data-ed]').forEach(b=>b.addEventListener('click', ev=>{ ev.preventDefault(); ev.stopPropagation(); rtOpen(WK.find(t=>t.id===b.dataset.ed)); }));
   $('#v-logros').querySelectorAll('[data-go]').forEach(el=>el.addEventListener('click', ev=>{ ev.preventDefault(); goPeak(PK.find(p=>p.id===el.dataset.go)); }));
 }
 let curTab = 'mine';
@@ -1434,7 +1510,211 @@ $('#dq').querySelectorAll('button').forEach(b=>b.onclick=()=>{ quality=b.dataset
 $('#spin').onclick = ()=>{ D.spin=!D.spin; D.ctrl.autoRotate=D.spin; $('#spin').setAttribute('aria-pressed', D.spin); };
 $('#dcomp').onclick = ()=>{ const t=D.ctrl.target, o=D.cam.position.clone().sub(t), y=o.y, r=Math.sqrt(Math.max(0,o.lengthSq()-y*y)); D.cam.position.set(t.x, t.y+y, t.z+r); D.spin=false; D.ctrl.autoRotate=false; $('#spin').setAttribute('aria-pressed','false'); };
 
+// ======================================================================
+//   AÑADIR RUTA DE WIKILOC: por enlace (cimas por el nombre de la ruta) o por GPX (cimas que pisaste)
+// ======================================================================
+const slugify = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const PREF = /^(pic|pico|pica|picu|puig|tuc|tuca|roc|tossal|turo|tuta|tossa|serra|cim|cima|mont|monte|mount|pena|penya|alto|el|la|les|los|las|de|del|d|dels|deth|era)-/;
+const coreKey = k => { let c = k, o; do { o = c; c = c.replace(PREF, ''); } while (c !== o); return c; };
+let slugIdx = null;   // nombre de cada cima en formato «enlace» (se calcula la primera vez)
+function peaksInSlug(slug){
+  if (!slugIdx) slugIdx = PK.map(p=>{ const k = slugify(p.name); return {p, k, c:coreKey(k)}; });
+  const s = '-' + slug + '-', best = new Map();
+  for (const o of slugIdx){
+    const hit = (o.k.length >= 4 && s.includes('-'+o.k+'-')) || (o.c.length >= 5 && s.includes('-'+o.c+'-'));
+    if (!hit) continue;
+    const key = o.c || o.k, sc = (o.p.lite ? 0 : 2) + (['ES','AD'].includes(o.p.cc) ? 1 : 0) + (s.includes('-'+o.k+'-') ? 1 : 0), cur = best.get(key);
+    if (!cur || sc > cur.sc) best.set(key, {p:o.p, sc});
+  }
+  return [...best.values()].map(o=>o.p);
+}
+const hav = (a1, o1, a2, o2) => { const r = Math.PI/180, x = (o2-o1)*r*Math.cos((a1+a2)/2*r), y = (a2-a1)*r; return 6371*Math.hypot(x, y); };
+function parseGPX(text){
+  const doc = new DOMParser().parseFromString(text, 'application/xml');
+  if (doc.getElementsByTagName('parsererror').length) throw new Error('El archivo no es un GPX válido');
+  const tag = n => { let a = doc.getElementsByTagName(n); if (!a.length) a = doc.getElementsByTagNameNS('*', n); return [...a]; };
+  let pts = tag('trkpt'); if (!pts.length) pts = tag('rtept');
+  const lat = [], lon = [], ele = [], tm = [];
+  if (!pts.length){   // KML / KMZ descomprimido: <coordinates>lon,lat,ele …</coordinates>
+    tag('coordinates').forEach(c=>c.textContent.trim().split(/\s+/).forEach(t=>{ const [lo, la, el] = t.split(',').map(Number); if (isFinite(la) && isFinite(lo)){ lat.push(la); lon.push(lo); ele.push(isFinite(el) ? el : NaN); tm.push(NaN); } }));
+    tag('coord').forEach(c=>{ const [lo, la, el] = c.textContent.trim().split(/\s+/).map(Number); if (isFinite(la) && isFinite(lo)){ lat.push(la); lon.push(lo); ele.push(isFinite(el) ? el : NaN); tm.push(NaN); } });
+    const wt = tag('when'); wt.forEach((w,i)=>{ if (i < tm.length) tm[i] = Date.parse(w.textContent); });
+  }
+  if (!pts.length && !lat.length) throw new Error('El archivo no tiene ningún track');
+  for (const p of pts){ const la = +p.getAttribute('lat'), lo = +p.getAttribute('lon'); if (!isFinite(la) || !isFinite(lo)) continue;
+    lat.push(la); lon.push(lo); const e = p.getElementsByTagName('ele')[0] || p.getElementsByTagNameNS('*','ele')[0], t = p.getElementsByTagName('time')[0] || p.getElementsByTagNameNS('*','time')[0];
+    ele.push(e ? +e.textContent : NaN); tm.push(t ? Date.parse(t.textContent) : NaN); }
+  const n = lat.length; let km = 0, mov = 0;
+  for (let i=1;i<n;i++){ const d = hav(lat[i-1], lon[i-1], lat[i], lon[i]); km += d; const dt = (tm[i]-tm[i-1])/3600000;
+    if (dt > 0 && dt < 0.1 && d/dt > 0.6 && d/dt < 15) mov += dt; }
+  // desnivel con un suavizado ligero para no sumar el ruido del GPS
+  const hasEle = ele.some(isFinite); let up = 0, mx = 0;
+  if (hasEle){ const sm = ele.map((_,i)=>{ let s = 0, c = 0; for (let k=Math.max(0,i-3); k<=Math.min(n-1,i+3); k++) if (isFinite(ele[k])){ s += ele[k]; c++; } return c ? s/c : NaN; });
+    let ref = sm.find(isFinite); for (const v of sm){ if (!isFinite(v)) continue; if (v > ref + 4){ up += v - ref; ref = v; } else if (v < ref - 4) ref = v; if (v > mx) mx = v; } }
+  const nameEl = doc.querySelector('trk > name') || doc.querySelector('metadata > name') || doc.getElementsByTagName('name')[0];
+  const t0 = tm.find(isFinite) || Date.parse((doc.querySelector('metadata > time') || {}).textContent || '');
+  // cimas: a menos de 120 m del track, o a menos de 300 m si el GPS marca una altura cercana a la de la cima
+  let a0 = 90, a1 = -90, o0 = 180, o1 = -180; for (let i=0;i<n;i++){ a0 = Math.min(a0, lat[i]); a1 = Math.max(a1, lat[i]); o0 = Math.min(o0, lon[i]); o1 = Math.max(o1, lon[i]); }
+  const peaks = [];
+  for (const p of PK){
+    if (p.lat < a0-0.006 || p.lat > a1+0.006 || p.lon < o0-0.008 || p.lon > o1+0.008) continue;
+    let bd = 1e9, be = NaN; for (let i=0;i<n;i++){ const d = hav(p.lat, p.lon, lat[i], lon[i]); if (d < bd){ bd = d; be = ele[i]; } }
+    if (bd < 0.15 || (bd < 0.4 && isFinite(be) && be > p.ele - 80) || (bd < 0.6 && mx && Math.abs(mx - p.ele) < 35)) peaks.push(p);
+  }
+  const hm = Math.floor(mov), mm = Math.round((mov - hm)*60);
+  return { name: nameEl ? nameEl.textContent.trim() : '', d: isFinite(t0) ? new Date(t0 - new Date(t0).getTimezoneOffset()*60000).toISOString().slice(0,10) : '',
+    km: Math.round(km*100)/100, up: Math.round(up), mx: Math.round(mx), mov: mov > 0.05 ? (hm ? `${hm} h ${mm} min` : `${mm} min`) : '', peaks,
+    hi: (()=>{ let b = -1, be = -1e9; for (let i=0;i<n;i++) if (isFinite(ele[i]) && ele[i] > be){ be = ele[i]; b = i; } return b >= 0 ? {lat:lat[b], lon:lon[b], ele:Math.round(be)} : null; })(),
+    trk: Array.from({length: Math.min(n, 400)}, (_,k)=>{ const i = Math.round(k*(n-1)/Math.max(1, Math.min(n,400)-1)); return [lat[i], lon[i]]; }) };
+}
+const RT = { link:null, gpx:null, sel:new Map() };   // sel: id de cima -> marcada
+function rtOpen(edit){ edit = edit && edit.user ? edit : null; RT.link = RT.gpx = null; RT.sel = new Map(); RT.edit = edit; $('#rtu').value = ''; $('#rtg').value = ''; $('#rtgl').textContent = 'Cargar GPX de la ruta (opcional)'; $('#rtg').parentNode.classList.remove('ok');
+  $('#rtt').value = ''; $('#rtdate').value = ''; $('#rtq').value = ''; $('#rtsug').innerHTML = ''; $('#rtres').hidden = true; $('#rtsave').disabled = true; $('#rtd').hidden = false;
+  $('#rth').textContent = edit ? 'Editar ruta' : 'Añadir ruta';
+  if (edit){ const m = (edit.u || '').match(/-(\d{5,})(?:[/?#]|$)/), slug = ((edit.u || '').match(/\/([a-z0-9-]+)-\d{5,}/i) || [])[1];
+    if (edit.u){ $('#rtu').value = edit.u; RT.link = {u: edit.u, id: edit.id, slug: (slug || '').toLowerCase()}; }
+    edit.peaks.forEach(id=>RT.sel.set(id, true)); $('#rtt').value = edit.t; $('#rtdate').value = edit.d || '';
+    if (!RT.link) RT.link = {u:'', id: edit.id, slug:''};
+    rtRender(false); return; }
+  // si acabas de copiar el enlace en Wikiloc, se pega solo (el iPhone te pide tocar «Pegar» una vez)
+  if (!edit && navigator.clipboard && navigator.clipboard.readText) navigator.clipboard.readText().then(t=>{ if (/wikiloc\.com|loc\.wiki/i.test(t || '') && !$('#rtu').value){ $('#rtu').value = t.trim(); rtLink(); } }).catch(()=>{}); }
+function rtClose(){ $('#rtd').hidden = true; }
+function rtLink(){
+  // vale el texto entero que comparte Wikiloc («¡Mira esta ruta de @Wikiloc! https://loc.wiki/t/…»)
+  const raw = $('#rtu').value.trim(), u = ((raw.match(/https?:\/\/[^\s"'<>]+/) || [raw])[0]).replace(/[).,;!]+$/, '');
+  let m;
+  if ((m = u.match(/wikiloc\.com\/(?:[^?#]*\/)?([a-z0-9-]+)-(\d{5,})(?:[/?#]|$)/i))) RT.link = {u: u.split('#')[0], id: m[2], slug: m[1].toLowerCase()};
+  else if ((m = u.match(/loc\.wiki\/t\/(\d{5,})/i) || u.match(/wikiloc\.com\/wikiloc\/(?:view|open-trail-link)\.do\?id=(\d{5,})/i))) RT.link = {u, id: m[1], slug: ''};   // enlace corto: solo el número de la ruta
+  else RT.link = null;
+  if (RT.link && raw !== u) $('#rtu').value = u;
+  if (raw && !RT.link) toast('Ese enlace no parece de una ruta de Wikiloc');
+  rtRender(true);
+  if (!$('#rtd').hidden && RT.link && !RT.link.slug && !$('#rtt').value) $('#rtt').focus();
+}
+function rtRender(fresh){
+  const L = RT.link, G = RT.gpx;
+  if (!L && !G){ $('#rtres').hidden = true; $('#rtsave').disabled = true; return; }
+  if (fresh){
+    const known = L && WK.find(t=>t.id===L.id);   // ruta que la app ya conoce: nombre, fecha y cimas
+    if (known && !G){ known.peaks.forEach(id=>{ if (!RT.sel.has(id)) RT.sel.set(id, true); }); if (!$('#rtt').value) $('#rtt').value = known.t; if (known.d) $('#rtdate').value = known.d; }
+    let found = G ? G.peaks : L.slug ? peaksInSlug(L.slug) : [];
+    if (G && !found.length && G.hi){
+      let near = null, nd = 1e9; for (const p of PK){ if (Math.abs(p.lat-G.hi.lat) > 0.02 || Math.abs(p.lon-G.hi.lon) > 0.03) continue; const d = hav(p.lat, p.lon, G.hi.lat, G.hi.lon); if (d < nd){ nd = d; near = p; } }
+      if (near && nd < 1.2 && Math.abs(near.ele - G.hi.ele) < 120) found = [near];
+      else {
+        const ref = near || PK.reduce((a,p)=>{ const d = Math.hypot(p.lat-G.hi.lat, p.lon-G.hi.lon); return !a || d < a.d ? {p, d} : a; }, null)?.p || {};
+        const nm = (G.name || '').replace(/^wikiloc\s*-\s*/i, '').split(/\s+(?:desde|des de|per|por|from|via|vía|amb|con|i|y)\s+|\s*[-–,(|]\s*/i)[0].trim();
+        const np = {id:'u'+Date.now(), name: nm || 'Cima de mi ruta', ele: G.hi.ele, lat: G.hi.lat, lon: G.hi.lon, cc: ref.cc || 'ES', range:'', sub:'', w: ref.w || 'gl', done:false, win:10, lite:1, mine:1};
+        PK.push(np); found = [np];
+      }
+    }
+    found.forEach(p=>{ if (!RT.sel.has(p.id)) RT.sel.set(p.id, true); });
+    if (!$('#rtt').value){ const t = (G && G.name) || (L && L.slug ? L.slug.replace(/-/g, ' ') : '') || (known ? known.t : ''); $('#rtt').value = t.charAt(0).toUpperCase() + t.slice(1); }
+    if (G && G.d) $('#rtdate').value = G.d; else if (!$('#rtdate').value && L && L.slug) $('#rtdate').value = new Date(Date.now() - new Date().getTimezoneOffset()*60000).toISOString().slice(0,10);
+  }
+  $('#rtstats').textContent = G ? [G.km ? kmf(G.km)+' km' : '', G.up ? '+'+fmt(G.up)+' m' : '', G.mx ? 'máx. '+fmt(G.mx)+' m' : '', G.mov].filter(Boolean).join(' · ')
+    : RT.edit ? 'Corrige lo que haga falta y guarda. Si cargas el GPX, pongo yo los km, el desnivel y el día.'
+    : WK.some(t=>t.id===L.id) ? 'Esta ruta ya la tenías: revisa las cimas y guarda.'
+    : L.slug ? 'Sin GPX: las cimas salen del nombre de la ruta. Revísalas.'
+    : RT.edit ? 'Corrige lo que haga falta y guarda.'
+    : 'Wikiloc no deja que la app lea este enlace corto: no sé el nombre, el día ni las cimas. Lo más fácil es cargar el GPX de la ruta (en Wikiloc: Descargar → GPX) y lo relleno todo yo. Si no, escribe el nombre, el día y busca la cima abajo.';
+  const box = $('#rtpeaks'); box.innerHTML = '';
+  if (!RT.sel.size) box.innerHTML = '<div class="none">No he encontrado ninguna cima. Búscala abajo para añadirla.</div>';
+  RT.sel.forEach((on, id)=>{ const p = PK.find(q=>q.id===id); if (!p) return;
+    const l = document.createElement('label');
+    l.innerHTML = p.mine ? `<input type="checkbox" ${on?'checked':''}><input class="rtpn" value="${esc(p.name)}" aria-label="Nombre de la cima"><small>${fmt(p.ele)} m · nueva</small>` : `<input type="checkbox" ${on?'checked':''}><b>${esc(p.name)}</b><small>${fmt(p.ele)} m</small>`;
+    if (p.mine) l.querySelector('.rtpn').oninput = e=>{ p.name = e.target.value.trim() || 'Cima de mi ruta'; };
+    l.querySelector('input').onchange = e=>{ RT.sel.set(id, e.target.checked); rtCan(); }; box.appendChild(l); });
+  $('#rtres').hidden = false; rtCan();
+  // si ya se sabe todo (GPX, enlace con el nombre de la ruta o ruta que ya conocía), se guarda sin preguntar nada
+  if (fresh && $('#rtt').value.trim() && $('#rtdate').value && (G || (!RT.edit && RT.sel.size && L && (L.slug || WK.some(t=>t.id===L.id))))) rtSave();
+  else if (fresh && G) (!$('#rtt').value.trim() ? $('#rtt') : $('#rtdate')).focus();
+}
+function rtCan(){ $('#rtsave').disabled = !((RT.link || RT.gpx) && $('#rtt').value.trim() && $('#rtdate').value); }
+function rtSave(){
+  const L = RT.link, G = RT.gpx || {}, peaks = [...RT.sel].filter(([,on])=>on).map(([id])=>id);
+  const r = { id: RT.edit ? RT.edit.id : L ? L.id : 'g' + Date.now(), t: $('#rtt').value.trim(), u: L ? L.u : (RT.edit ? RT.edit.u : ''), d: $('#rtdate').value, km: G.km || 0, up: G.up || 0, mx: G.mx || 0, mov: G.mov || '', diff: '', peaks, n: 0, user: 1 };
+  if (RT.edit && RT.edit.id !== r.id){ userRoutes = userRoutes.filter(t=>t.id!==RT.edit.id); const j = WK.findIndex(t=>t.id===RT.edit.id); if (j >= 0) WK.splice(j, 1); }
+  const old = WK.find(t=>t.id===r.id); if (old && old.img) r.img = old.img; if (old && !G.km){ r.km = old.km; r.up = old.up; r.mx = old.mx; r.mov = old.mov; r.diff = old.diff; }
+  if (old && old.n){ r.n = old.n; if (!G.km){ r.km = old.km; r.up = old.up; r.mx = old.mx; r.mov = old.mov; r.diff = old.diff; } }
+  userRoutes = userRoutes.filter(t=>t.id!==r.id).concat([r]); store.set('cimas-rutas', userRoutes);
+  const i = WK.findIndex(t=>t.id===r.id); if (i >= 0) WK[i] = r; else WK.push(r);
+  indexWK();
+  const nuevas = peaks.filter(id=>{ const p = PK.find(q=>q.id===id); return p && !isDone(p); });
+  peaks.forEach(id=>{ const p = PK.find(q=>q.id===id); if (p) setDone(p, true); });
+  const mias = PK.filter(p=>p.mine && (peaks.includes(p.id) || WK.some(t=>t.peaks.includes(p.id))));
+  store.set('cimas-picos', mias.map(({id,name,ele,lat,lon,cc,range,sub,w,done,win,lite,mine})=>({id,name,ele,lat,lon,cc,range,sub,w,done,win,lite,mine})));
+  slugIdx = null; mias.forEach(p=>{ if (!RANK.has(p.id)) RANK.set(p.id, [...PK].filter(q=>q.ele>p.ele).length+1); });
+  if (G.trk) trackCover(G.trk, G.hi).then(img=>{ r.img = img; store.set('cimas-rutas', userRoutes); if (curTab==='logros') logros(); }).catch(()=>{});
+  rtClose(); refreshLists(); buildPins(); fotosMias();
+  tab('logros'); if (typeof setSheet === 'function') setSheet('full');
+  setTimeout(()=>{ const el = [...document.querySelectorAll('#v-logros [data-ed]')].find(b=>b.dataset.ed===r.id); const card = el && el.closest('.route');
+    if (card){ const go = ()=>card.scrollIntoView({block:'center'}); go(); setTimeout(go, 500); card.classList.add('flash'); setTimeout(()=>card.classList.remove('flash'), 3000); } }, 450);
+  const names = peaks.map(id=>(PK.find(q=>q.id===id)||{}).name).filter(Boolean);
+  if (RT.edit) toast('✓ Ruta corregida'); else toast(names.length ? `✓ Ruta añadida · ${names.join(', ')}${nuevas.length ? ` (${nuevas.length === 1 ? 'nueva' : nuevas.length + ' nuevas'})` : ''}` : '✓ Ruta añadida');
+}
+const fotoBusy = new Set(); let fotoT = 0;
+async function peakPhoto(p){
+  if (!p || !p.lite || (p.id in FOTOS) || fotoBusy.has(p.id) || !navigator.onLine) return;
+  fotoBusy.add(p.id);
+  try {
+    const api = 'https://commons.wikimedia.org/w/api.php?format=json&origin=*&'; let file = null;
+    if (/^q\d+$/.test(p.id)){ const j = await (await fetch(`https://www.wikidata.org/w/api.php?action=wbgetclaims&entity=Q${p.id.slice(1)}&property=P18&format=json&origin=*`)).json();
+      const c = j.claims && j.claims.P18 && j.claims.P18[0]; if (c && c.mainsnak.datavalue) file = 'File:' + c.mainsnak.datavalue.value; }
+    if (!file){ const j = await (await fetch(api + `action=query&list=geosearch&gscoord=${p.lat}|${p.lon}&gsradius=3000&gsnamespace=6&gslimit=100`)).json();
+      const key = coreKey(slugify(p.name)).split('-').filter(w=>w.length >= 4);
+      const hit = ((j.query && j.query.geosearch) || []).find(g=>{ const t = '-' + slugify(g.title.replace(/\.[a-z]+$/i, '')) + '-'; return key.length && key.every(w=>t.includes(w)) && /\.(jpe?g|png|webp)$/i.test(g.title); });
+      if (hit) file = hit.title; }
+    let val = 0;
+    if (file){ const j = await (await fetch(api + `action=query&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=480&titles=${encodeURIComponent(file)}`)).json();
+      const pg = Object.values((j.query && j.query.pages) || {})[0], ii = pg && pg.imageinfo && pg.imageinfo[0];
+      if (ii){ const m = ii.extmetadata || {}, txt = h => (h || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+        val = {src: ii.thumburl || ii.url, u: ii.descriptionurl, a: txt(m.Artist && m.Artist.value).slice(0, 80), l: txt(m.LicenseShortName && m.LicenseShortName.value)}; } }
+    FOTOS[p.id] = val; store.set('cimas-fotos', FOTOS);
+    if (val){ clearTimeout(fotoT); fotoT = setTimeout(()=>{ refreshLists(); if (D && D.cur && D.cur.id === p.id && $('#dphoto').hidden){ const f = val; $('#dphoto').hidden = false; $('#dphoto').href = f.u; $('#dpt').setAttribute('style', thumbStyle(p)); $('#dpc').innerHTML = `<b>Foto</b> · ${esc(f.a || 'Wikimedia Commons')}<br>${esc(f.l || '')} · Wikimedia Commons`; } }, 300); }
+  } catch(e){} finally { fotoBusy.delete(p.id); }
+}
+async function fotosMias(){ for (const p of PK.filter(q=>q.lite && isDone(q) && !(q.id in FOTOS))) await peakPhoto(p); }
+// portada de la ruta: foto aérea de la zona con tu track dibujado encima
+async function trackCover(trk, hi){
+  const W = 360, H = 220, la = trk.map(p=>p[0]), lo = trk.map(p=>p[1]);
+  const X = (o,z)=>(o+180)/360*256*2**z, Y = (a,z)=>{ const s = Math.sin(a*Math.PI/180); return (0.5 - Math.log((1+s)/(1-s))/(4*Math.PI))*256*2**z; };
+  const a0 = Math.min(...la), a1 = Math.max(...la), o0 = Math.min(...lo), o1 = Math.max(...lo);
+  let z = 17; while (z > 3 && (X(o1,z)-X(o0,z) > W*0.8 || Y(a0,z)-Y(a1,z) > H*0.8)) z--;
+  const cx = (X(o0,z)+X(o1,z))/2, cy = (Y(a0,z)+Y(a1,z))/2, x0 = cx - W/2, y0 = cy - H/2;
+  const c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d'); g.fillStyle = '#24384a'; g.fillRect(0,0,W,H);
+  const jobs = []; for (let tx = Math.floor(x0/256); tx <= Math.floor((x0+W)/256); tx++) for (let ty = Math.floor(y0/256); ty <= Math.floor((y0+H)/256); ty++)
+    jobs.push(loadImg(TILE_IMG(z, tx, ty)).then(im=>g.drawImage(im, tx*256 - x0, ty*256 - y0)).catch(()=>{}));
+  await Promise.all(jobs);
+  g.lineJoin = g.lineCap = 'round'; const path = ()=>{ g.beginPath(); trk.forEach(([a,o],i)=>{ const px = X(o,z)-x0, py = Y(a,z)-y0; i ? g.lineTo(px,py) : g.moveTo(px,py); }); };
+  path(); g.strokeStyle = 'rgba(0,0,0,.45)'; g.lineWidth = 6; g.stroke(); path(); g.strokeStyle = '#ff5a3c'; g.lineWidth = 3; g.stroke();
+  if (hi){ const px = X(hi.lon,z)-x0, py = Y(hi.lat,z)-y0; g.beginPath(); g.arc(px, py, 6, 0, 7); g.fillStyle = '#fff'; g.fill(); g.lineWidth = 3; g.strokeStyle = '#ff5a3c'; g.stroke(); }
+  return c.toDataURL('image/jpeg', 0.72);
+}
+function removeRoute(id){
+  const r = userRoutes.find(t=>t.id===id); if (!r || !confirm(`¿Quitar la ruta «${r.t}»? Las cimas siguen marcadas como hechas.`)) return;
+  userRoutes = userRoutes.filter(t=>t.id!==id); store.set('cimas-rutas', userRoutes);
+  const base = WK0.find(t=>t.id===id), i = WK.findIndex(t=>t.id===id);
+  if (i >= 0){ if (base) WK[i] = base; else WK.splice(i, 1); }
+  indexWK(); refreshLists();
+}
+$('#addrt').onclick = rtOpen; $('#rtclose').onclick = rtClose;
+$('#rtd').addEventListener('click', e=>{ if (e.target.id === 'rtd') rtClose(); });
+$('#rtu').addEventListener('change', rtLink); $('#rtu').addEventListener('paste', ()=>setTimeout(rtLink, 0));
+let rtT = 0; $('#rtu').addEventListener('input', ()=>{ clearTimeout(rtT); rtT = setTimeout(()=>{ if (/https?:\/\/\S{8,}/.test($('#rtu').value)) rtLink(); }, 500); });
+$('#rtpaste').onclick = async ()=>{ try { $('#rtu').value = (await navigator.clipboard.readText()).trim(); rtLink(); } catch(e){ $('#rtu').focus(); toast('Mantén pulsado el campo y elige «Pegar»'); } };
+$('#rtg').onchange = async e=>{ const f = e.target.files[0]; if (!f) return;
+  RT.gpx = null; try { RT.gpx = parseGPX(await f.text()); $('#rtgl').textContent = `✓ ${f.name}`; $('#rtg').parentNode.classList.add('ok'); $('#rtt').value = ''; rtRender(true); }
+  catch(err){ console.error(err); if (!RT.gpx) toast('No he podido leer ese archivo: ' + (err.message || err)); else toast('Error al guardar: ' + (err.message || err)); } };
+$('#rtt').oninput = rtCan; $('#rtdate').onchange = rtCan;
+$('#rtq').oninput = ()=>{ const q = norm($('#rtq').value.trim()), box = $('#rtsug'); box.innerHTML = ''; if (q.length < 3) return;
+  PK.filter(p=>norm(p.name).includes(q)).sort((a,b)=>(a.lite?1:0)-(b.lite?1:0) || b.ele-a.ele).slice(0, 8).forEach(p=>{
+    const b = document.createElement('button'); b.type = 'button'; b.textContent = `${p.name} · ${fmt(p.ele)} m`;
+    b.onclick = ()=>{ RT.sel.set(p.id, true); $('#rtq').value = ''; box.innerHTML = ''; rtRender(false); }; box.appendChild(b); }); };
+$('#rtsave').onclick = rtSave;
+
 // ---------- arranque ----------
+setTimeout(fotosMias, 4000);
 window.__cimas = { goPeak, openDetail, setSheet, tab, switchWorld, byId: id => PK.find(p=>p.id===id),
   jumpGlobe: (lat, lon, alt)=>{ gfly=null; G.cam.position.copy(dirOf(lat,lon)).multiplyScalar(R0+alt); G.altT = alt; G.cam.lookAt(0,0,0); G.ctrl.update(); gLodT=0; },
   jump: (lon, lat, dist, polar, az)=>{ fly=null; const x=toX(lon), z=toZ(lat); W.ctrl.target.set(x,0,z); W.cam.position.set(x+Math.sin(az||0)*Math.sin(polar)*dist, Math.cos(polar)*dist, z+Math.cos(az||0)*Math.sin(polar)*dist); W.ctrl.update(); lodT=0; },
