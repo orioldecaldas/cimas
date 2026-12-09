@@ -437,8 +437,10 @@ const tier = e => e>=8000?'t8':e>=6000?'t6':e>=4000?'t4':e>=3000?'t3':'';
 // miles de cimas más (Wikidata): sin maqueta guardada; su maqueta se monta al momento con relieve y foto aérea descargados
 const DN = (()=>{ try { return new Intl.DisplayNames(['es'], {type:'region'}); } catch(e){ return null; } })();
 const ccName = c => CCN[c] || (c && DN ? (DN.of(c) || c) : (c || ''));
+// cimas hechas que no tienen maqueta propia (vienen de la lista de Wikidata)
+const DONE_LITE = new Set(['q17482071']);   // Gallina Pelada
 (window.LITE || []).forEach(([q, name, ele, lat, lon, cc, w])=>{
-  PK.push({id:'q'+q, name, ele, lat, lon, cc:cc||'', range:'', sub:'', w, done:false, win: ele>6000 ? 18 : ele>4000 ? 14 : ele>2500 ? 12 : 10, lite:1}); });
+  PK.push({id:'q'+q, name, ele, lat, lon, cc:cc||'', range:'', sub:'', w, done:DONE_LITE.has('q'+q), win: ele>6000 ? 18 : ele>4000 ? 14 : ele>2500 ? 12 : 10, lite:1}); });
 try { (JSON.parse(localStorage.getItem('cimas-picos')) || []).forEach(p=>{ if (!PK.some(q=>q.id===p.id)) PK.push(p); }); } catch(e){}
 const profOf = p => p.prof || Array.from({length:48}, (_,i)=>{ const x = Math.abs(i/47*2-1); return p.ele*(0.55 + 0.45*Math.pow(1-x, 1.6)); });
 const RANK =new Map([...PK].sort((a,b)=>b.ele-a.ele).map((p,i)=>[p.id,i+1]));

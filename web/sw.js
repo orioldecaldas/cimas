@@ -1,5 +1,5 @@
 // Cimas: guarda lo que ya has visto para usarlo sin cobertura
-const CACHE = 'cimas-v5', TILES = 'cimas-teselas-v1', TMAX = 3000;
+const CACHE = 'cimas-v6', TILES = 'cimas-teselas-v1', TMAX = 3000;
 const APP = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './thumbs.jpg'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(APP)).catch(()=>{})); self.skipWaiting(); });
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('cimas-v') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
